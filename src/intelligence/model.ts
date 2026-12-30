@@ -155,6 +155,7 @@ export type Job = {
   screen?: Screen;
   reason?: string;
   provenance: string[];
+  renderPrompts?: { attempt: number; text: string }[];
   history: { asset: string; screen: Screen }[];
 };
 export type Study = Pick<

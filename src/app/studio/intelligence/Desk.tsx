@@ -95,7 +95,11 @@ export default function Desk() {
   async function load(key = token, search = q, start = offset, ref = selected?.id, only = state) {
     const next: Report = await request(
       key,
-      '?q=' + encodeURIComponent(search) + '&offset=' + start + (ref ? '&ref=' + ref : only ? '&state=' + only : ''),
+      '?q=' +
+        encodeURIComponent(search) +
+        '&offset=' +
+        start +
+        (ref ? '&ref=' + ref : only ? '&state=' + only : ''),
     );
     set(next);
     page(start);
@@ -117,7 +121,8 @@ export default function Desk() {
   function submit(action: string, form?: FormData, j?: Job) {
     const body = form || new FormData();
     body.set('action', action);
-    if (['import', 'plan', 'assign', 'assign-all'].includes(action)) body.set('settings', JSON.stringify(settings));
+    if (['import', 'plan', 'assign', 'assign-all'].includes(action))
+      body.set('settings', JSON.stringify(settings));
     body.set('id', j?.id || selected?.id || '');
     body.set('version', String(j?.updated));
     if (j) body.set('stage', j.stage);
@@ -489,7 +494,7 @@ export default function Desk() {
                     {job.stage} / {job.state}
                   </small>
                   <h2>{job.concept?.title || 'Reference analysis'}</h2>
-                  <p>{job.error || job.reason}</p>
+                  <p>{job.error || (job.state !== 'review' && job.reason)}</p>
                   <div className={css.frames}>
                     {ref?.frames.map((f, i) => (
                       <Frame token={token} key={i} id={f.id} alt="Source" />
@@ -508,14 +513,23 @@ export default function Desk() {
                       values={{
                         reference: job.ref,
                         providers: job.provenance,
+                        prompts: job.renderPrompts?.map((p) => 'Attempt ' + p.attempt + ' · ' + p.text) || [],
                         attempt: job.attempt,
                         tries: job.tries,
                       }}
                     />
                     {job.history.map((h, i) => (
-                      <p key={i}>
-                        {h.screen.total}/100 · {h.screen.critical.join(', ')} {h.screen.critique}
-                      </p>
+                      <details key={i}>
+                        <summary>
+                          Previous attempt {i + 1} · {h.screen.total}/100
+                        </summary>
+                        <div className={css.frames}>
+                          <Frame token={token} id={h.asset} alt="Earlier candidate" />
+                        </div>
+                        <p>
+                          {h.screen.critical.join(', ')} {h.screen.critique}
+                        </p>
+                      </details>
                     ))}
                   </details>
                   {job.screen && (
@@ -571,6 +585,12 @@ export default function Desk() {
                           <label>
                             Structured response
                             <textarea required rows={7} name="content" />
+                          </label>
+                        )}
+                        {job.stage === 'render' && (
+                          <label>
+                            Actual prompt used (private)
+                            <textarea name="actualPrompt" rows={4} />
                           </label>
                         )}
                         <label>
@@ -669,8 +689,8 @@ export default function Desk() {
               <h2>Production</h2>
               <Pairs values={data.providers} />
               <p>
-                Server limits · {data.attempts} attempts · {data.limit}¢ daily · score {data.threshold} to pass. API keys and ceilings are set
-                on the server.
+                Server limits · {data.attempts} attempts · {data.limit}¢ daily · score {data.threshold} to
+                pass. API keys and ceilings are set on the server.
               </p>
             </aside>
             <div>

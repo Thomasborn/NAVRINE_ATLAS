@@ -166,6 +166,7 @@ export async function POST(req: Request) {
         stage,
         stage === 'render' ? Buffer.from(await files[0].arrayBuffer()) : JSON.parse(field('content', 100000)),
         field('credit', 160),
+        field('actualPrompt', 12000),
       );
     } else {
       edit(

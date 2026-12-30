@@ -74,8 +74,7 @@ export const isVideo = (name: string, type = '') =>
   type.startsWith('video/') || /\.(mp4|mov|webm|m4v)$/i.test(name);
 export async function frames(file: File, samples = 6) {
   const bytes = Buffer.from(await file.arrayBuffer());
-  if (!isVideo(file.name, file.type))
-    return [await normalize(bytes)];
+  if (!isVideo(file.name, file.type)) return [await normalize(bytes)];
   const temp = await mkdtemp(join(tmpdir(), 'atlas-'));
   try {
     const path = join(temp, 'input');

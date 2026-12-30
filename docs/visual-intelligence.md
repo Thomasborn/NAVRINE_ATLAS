@@ -75,3 +75,9 @@ The single-host design uses indexed queue claims and content-addressed media. Th
 ## Verification
 
 Run `npm run test:engine`. Set `TEST_VIDEO=1` to include FFmpeg sampling. Tests use temporary stores, generated fixtures and injected provider responses. No paid calls are required. Run `npm run build` and smoke-test the existing routes, the locked editor, then an authorized import. Confirm private media returns 401 without the key and a review candidate returns 404 on the public image route. Do not use production for a publishing test.
+
+## Legacy media and proof history
+
+The Next.js proxy blocks both legacy reference directories, `/images/instagram/` and `/images/signals/`. Exclude these directories from any static upload or CDN, purge previously cached copies, and keep imports outside the web root. A CDN serving files directly can bypass the application. New imports go only to the protected database.
+
+During a manual render enter the actual prompt used for that attempt. The private generation record shows these prompts and previous rejected previews. Automated image jobs capture the compiled request prompt. Check any externally modified prompt against the plan before approval. The public study contains the reusable prompt from the approved concept. The private attempt log remains internal.

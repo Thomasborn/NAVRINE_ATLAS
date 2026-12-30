@@ -317,7 +317,10 @@ test('Anthropic adapter sends private frames with a supported schema and refuses
     assert.ok(!String(init.body).includes(meta.url));
     return Response.json({
       stop_reason: stop,
-      content: [{ type: 'thinking', thinking: '' }, { type: 'text', text: JSON.stringify(dna) }],
+      content: [
+        { type: 'thinking', thinking: '' },
+        { type: 'text', text: JSON.stringify(dna) },
+      ],
     });
   });
   const run = () =>
@@ -362,7 +365,15 @@ test('A corrected render is not blocked by its own rejected attempt, the thresho
   const { j } = await setup();
   const variant = async (x: number) =>
     sharp(await candidate())
-      .composite([{ input: await sharp({ create: { width: 4, height: 4, channels: 3, background: 'red' } }).png().toBuffer(), left: x, top: 40 }])
+      .composite([
+        {
+          input: await sharp({ create: { width: 4, height: 4, channels: 3, background: 'red' } })
+            .png()
+            .toBuffer(),
+          left: x,
+          top: 40,
+        },
+      ])
       .png()
       .toBuffer();
   await manual(j.id, 'render', await variant(40), 'test');
@@ -385,7 +396,12 @@ test('Folder import keeps carousel order, ignores covers and is resumable', asyn
   const post = join(root, 'DxTest_post');
   mkdirSync(post, { recursive: true });
   mkdirSync(join(root, 'not a post!'));
-  const colors = { 'cover.jpg': 'black', 'slide_02.jpg': 'blue', 'slide_10.jpg': 'green', 'slide_02_thumb.jpg': 'red' };
+  const colors = {
+    'cover.jpg': 'black',
+    'slide_02.jpg': 'blue',
+    'slide_10.jpg': 'green',
+    'slide_02_thumb.jpg': 'red',
+  };
   for (const [name, color] of Object.entries(colors)) writeFileSync(join(post, name), await image(color));
   writeFileSync(join(post, 'post.json'), JSON.stringify({ creator: 'someone', caption: '#grid study' }));
   assert.deepEqual(postFiles(post), ['slide_02.jpg', 'slide_10.jpg']);
@@ -406,5 +422,25 @@ test('Folder import keeps carousel order, ignores covers and is resumable', asyn
   ).json();
   assert.deepEqual(report.states, [{ state: 'manual', n: 1 }]);
   assert.equal(report.jobs.length, 1);
-  assert.deepEqual({ ...report.collections[0], synced: 0 }, { name: 'Set', total: 1, media: 1, dna: 0, synced: 0 });
+  assert.deepEqual(
+    { ...report.collections[0], synced: 0 },
+    { name: 'Set', total: 1, media: 1, dna: 0, synced: 0 },
+  );
+});
+
+test('A successful retry keeps previous proofs and prompt provenance private', async () => {
+  const { j } = await setup();
+  await manual(j.id, 'render', await image('orange'), 'artist', 'First private attempt');
+  await manual(j.id, 'evaluate', verdict, 'editor');
+  await manual(j.id, 'render', await candidate(), 'artist', 'Second private attempt');
+  await manual(j.id, 'evaluate', verdict, 'editor');
+  const draft = job(j.id);
+  assert.equal(draft.state, 'review');
+  assert.equal(draft.history.length, 1);
+  assert.equal(draft.reason, undefined);
+  assert.equal(draft.renderPrompts?.[1].text, 'Second private attempt');
+  process.env.ATLAS_PUBLISH = 'yes';
+  edit(j.id, 'approve', '', undefined, draft.updated);
+  edit(j.id, 'publish', '', undefined, job(j.id).updated);
+  assert.doesNotMatch(JSON.stringify(published(j.id)), /private attempt|renderPrompts|history/);
 });

@@ -1,6 +1,7 @@
 import { randomUUID } from 'node:crypto';
 import {
   assignmentSchema,
+  compile,
   conceptSchema,
   dnaSchema,
   evaluationSchema,
@@ -98,8 +99,10 @@ function advance(j: Job, result: unknown, media?: Media) {
     case 'evaluate': {
       const { nearest, distance } = distances(j);
       j.screen = screen(evaluationSchema.parse(result), nearest, distance, j.frame!, threshold());
-      if (j.screen.pass) j.state = 'review';
-      else {
+      if (j.screen.pass) {
+        j.state = 'review';
+        j.reason = undefined;
+      } else {
         j.state = 'rejected';
         j.reason = [...j.screen.critical, j.screen.critique].join('. ');
         if (j.attempt < attempts()) regenerate(j, j.reason);
@@ -110,7 +113,7 @@ function advance(j: Job, result: unknown, media?: Media) {
   save(j);
 }
 
-export async function manual(id: string, stage: string, input: unknown, credit: string) {
+export async function manual(id: string, stage: string, input: unknown, credit: string, actualPrompt = '') {
   const media = Buffer.isBuffer(input) ? await normalize(input) : undefined;
   atomic(() => {
     const j = job(id);
@@ -122,6 +125,9 @@ export async function manual(id: string, stage: string, input: unknown, credit: 
     )
       throw Error('Invalid manual step');
     j.provenance.push(stage + ' · manual · ' + credit.slice(0, 160));
+    if (stage === 'render' && actualPrompt.trim()) {
+      (j.renderPrompts ??= []).push({ attempt: j.attempt, text: actualPrompt });
+    }
     advance(j, input, media);
   });
 }
@@ -168,6 +174,9 @@ export function claim() {
     next.lease = randomUUID();
     next.due = now + 180000;
     next.provenance.push(next.stage + ' · ' + p.name + ' · ' + p.model);
+    if (next.stage === 'render' && next.tries === 1) {
+      (next.renderPrompts ??= []).push({ attempt: next.attempt, text: compile(next.concept!, next.reason) });
+    }
     save(next);
     return next;
   });
@@ -264,7 +273,9 @@ function publication(j: Job, credit: string): Study {
 export function assign(input: unknown, id?: string, version?: number) {
   const engines: Assignment = assignmentSchema.parse(input);
   return atomic(() => {
-    const waiting = id ? [job(id)] : docs<Job>(
+    const waiting = id
+      ? [job(id)]
+      : docs<Job>(
           `SELECT doc FROM jobs WHERE state='manual' OR (state='queued' AND
             json_extract(doc,iif(json_extract(doc,'$.stage')='render','$.settings.image','$.settings.vision'))='manual')`,
         );
