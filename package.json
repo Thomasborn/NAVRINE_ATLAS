@@ -3,6 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "test:engine": "tsx --test tests/engine.test.ts",
+    "worker": "tsx scripts/atlas-worker.ts",
+    "import:folder": "tsx scripts/atlas-import.ts",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
@@ -14,15 +17,18 @@
     "next": "16.2.10",
     "react": "19.2.4",
     "react-dom": "19.2.4",
-    "three": "^0.185.1"
+    "sharp": "^0.34.5",
+    "three": "^0.185.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^20",
+    "@types/node": "^22.20.8",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/three": "^0.185.0",
     "eslint": "^9",
     "eslint-config-next": "16.2.10",
+    "tsx": "^4.23.18",
     "typescript": "^5"
   }
 }
