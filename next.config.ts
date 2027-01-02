@@ -2,7 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: "standalone",
-  distDir: ".next-build",
+  // Vercel only picks up builds from .next
+  distDir: process.env.VERCEL ? ".next" : ".next-build",
   async headers() {
     // public/ files default to max-age=0, forcing a revalidation round trip per asset on every visit
     const cache = (value: string) => [{ key: "Cache-Control", value }];
