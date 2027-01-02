@@ -1156,10 +1156,9 @@ section {
 }
 
 .mood-street {
-  background: #050505;
-  background-image:
-    radial-gradient(circle at 40% 60%, rgba(184, 255, 77, 0.3) 0%, transparent 25%),
-    linear-gradient(135deg, #0a0a0a, #1a1a0a);
+  background-image: url('/images/indie_sleaze.png');
+  background-size: cover;
+  background-position: center;
 }
 .mood-street::after {
   content: "";
@@ -1185,8 +1184,9 @@ section {
 }
 
 .mood-local {
-  background:
-    linear-gradient(135deg, #3a1f0a 0%, #6b3a1a 40%, #f3ead7 80%, #b8804a 100%);
+  background-image: url('/images/local_heritage_future.png');
+  background-size: cover;
+  background-position: center;
 }
 
 .mood-cyberstreet {
@@ -1196,11 +1196,34 @@ section {
     #1a0a2b;
 }
 
-.mood-receipt { background-image: url('/images/receipt_paper.webp'); background-size: cover; background-position: center; }
-.mood-datamosh { background-image: url('/images/datamosh.webp'); background-size: cover; background-position: center; }
-.mood-blob { background-image: url('/images/blob_tracking.webp'); background-size: cover; background-position: center; }
-.mood-night-vision { background-image: url('/images/night_vision.webp'); background-size: cover; background-position: center; }
-.mood-crt { background-image: url('/images/crt.webp'); background-size: cover; background-position: center; }
+.mood-receipt { background-image: url('/images/receipt_paper.png'); background-size: cover; background-position: center; }
+.mood-datamosh { background-image: url('/images/datamosh.png'); background-size: cover; background-position: center; }
+.mood-blob { background-image: url('/images/blob_tracking.png'); background-size: cover; background-position: center; }
+.mood-night-vision { background-image: url('/images/night_vision.png'); background-size: cover; background-position: center; }
+.mood-crt { background-image: url('/images/crt.png'); background-size: cover; background-position: center; }
+.mood-acidwave, .mood-acid-y2k { background-image: url('/images/01_Acidwave.png'); background-size: cover; background-position: center; }
+.mood-hyperbloom { background-image: url('/images/06_Hyperbloom.png'); background-size: cover; background-position: center; }
+.mood-dreamscape, .mood-3d-surrealism { background-image: url('/images/04_Dreamscape.png'); background-size: cover; background-position: center; }
+.mood-halftone { background-image: url('/images/05_Halftone.png'); background-size: cover; background-position: center; }
+.mood-neo-brutalism, .mood-editorial-brutalism { background-image: url('/images/07_Neo-Brutalism.png'); background-size: cover; background-position: center; }
+.mood-neo-swiss { background-image: url('/images/08_Neo-Swiss.png'); background-size: cover; background-position: center; }
+.mood-synthwave, .mood-vaporwave { background-image: url('/images/09_Synthwave.png'); background-size: cover; background-position: center; }
+.mood-vector-surrealism { background-image: url('/images/10_Vector-Surrealism.png'); background-size: cover; background-position: center; }
+.mood-baugasm { background-image: url('/images/Melting_neon_colored_fluid_shapes_20261017192315.jpg'); background-size: cover; background-position: center; }
+.mood-frutiger-aero { background-image: url('/images/frutiger_aero.png'); background-size: cover; background-position: center; }
+.mood-vectorheart { background-image: url('/images/vectorheart.png'); background-size: cover; background-position: center; }
+.mood-metalheart { background-image: url('/images/metalheart.png'); background-size: cover; background-position: center; }
+.mood-1-bit-dither { background-image: url('/images/one_bit_dither.png'); background-size: cover; background-position: center; }
+.mood-naive-design { background-image: url('/images/naive_design.png'); background-size: cover; background-position: center; }
+.mood-biopunk-solarpunk { background-image: url('/images/biopunk_solarpunk.png'); background-size: cover; background-position: center; }
+.mood-psx-low-poly { background-image: url('/images/psx_low_poly.png'); background-size: cover; background-position: center; }
+.mood-retrofuturism { background-image: url('/images/retrofuturism.png'); background-size: cover; background-position: center; }
+.mood-risograph-cartography { background-image: url('/images/risograph_cartography.png'); background-size: cover; background-position: center; }
+.mood-cyanotype-indigo-grain { background-image: url('/images/cyanotype_indigo_grain.png'); background-size: cover; background-position: center; }
+.mood-liquid-glass-ui { background-image: url('/images/liquid_glass_ui.png'); background-size: cover; background-position: center; }
+.mood-indonesian-vernacular { background-image: url('/images/indonesian_vernacular.png'); background-size: cover; background-position: center; }
+.mood-indieweb-winamp-skins { background-image: url('/images/indieweb_winamp_skins.png'); background-size: cover; background-position: center; }
+.mood-alpine-utility { background-image: url('/images/alpine_utility.png'); background-size: cover; background-position: center; }
 
 
 /* ---------- Taste matrix ---------- */
@@ -2286,3 +2309,33 @@ section {
   .taste-detail { grid-template-columns: 1fr; }
   .taste-detail .td-head { grid-column: span 1; }
 }
+
+/* GOATED DESIGN STYLES */
+.mood-acid-y2k { background: url('/images/goated/acid_y2k_1791024133803.jpg') center/cover; }
+.mood-neo-swiss { background: url('/images/goated/neo_swiss_1791024146788.jpg') center/cover; }
+.mood-3d-surrealism { background: url('/images/goated/3d_surrealism_1791024205143.jpg') center/cover; }
+.mood-vector-surrealism { background: url('/images/goated/vector_surrealism_1791024216456.jpg') center/cover; }
+.mood-halftone { background: url('/images/goated/halftone_1791024231932.jpg') center/cover; }
+.mood-baugasm { background: url('/images/goated/baugasm_1791024256003.jpg') center/cover; }
+.mood-ascii { background: url('/images/goated/ascii_1791024292883.jpg') center/cover; }
+.mood-pop-illustration { background: url('/images/goated/pop_illustration_1791024328868.jpg') center/cover; }
+.mood-thermal { background: url('/images/goated/thermal_heatmap_1791024341099.jpg') center/cover; }
+.mood-vaporwave { background: url('/images/goated/vaporwave_1791024352511.jpg') center/cover; }
+
+/* REEL #4 AESTHETICS */
+.mood-ascii-graphics { background: #1a1a1a; }
+.mood-genx-soft-club { background: #1a1a1a; }
+.mood-editorial-brutalism { background: #1a1a1a; }
+.mood-construction-grids { background: #1a1a1a; }
+.mood-data-visuals { background: #1a1a1a; }
+
+
+/* TASTE SKILLS */
+.ts-stealing { background: url('/images/taste/taste_stealing_1791028886196.jpg') center/cover; }
+.ts-consuming { background: url('/images/taste/taste_consuming_1791028902264.jpg') center/cover; }
+.ts-knowledge { background: url('/images/taste/taste_knowledge_1791028917890.jpg') center/cover; }
+.ts-inferring { background: #1a1a1a; }
+.ts-extracting { background: #1a1a1a; }
+.ts-recreating { background: #1a1a1a; }
+.ts-compounding { background: #1a1a1a; }
+

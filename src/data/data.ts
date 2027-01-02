@@ -1,9 +1,299 @@
 // ===========================================================
-// NAVRINE ATLAS — Sample data (realistic, editorial)
+// NAVRINE ATLAS — Studio-Authored Design Intelligence
 // ===========================================================
 
 export const ATLAS_DATA = {
   featuredSignals: [
+    {
+      id: "acidwave-fluid-surrealism",
+      title: "Acidwave: Fluid Neon Chrome & Liquid Distortion",
+      desc: "High-saturation melting fluids, psychedelic neon gradients, and iridescent chrome textures bridging surreal liquid forms with club culture and experimental web UI.",
+      category: "Aesthetic",
+      useCase: "Music Visuals · Festival Identity · Experimental Web",
+      moodClass: "mood-acidwave",
+      palette: ["#39FF14", "#FF00FF", "#00FFFF", "#7928CA", "#0D0D11"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Rising +280%",
+      image: "/images/01_Acidwave.png",
+      gallery: [
+        "/images/Melting_neon_colored_fluid_shapes_20261017192315.jpg",
+        "/images/Surreal_liquid_shapes_illustration_20261017192315.jpg"
+      ],
+      visualTraits: ["Melting Neon Gradients", "Liquid Chrome Shaders", "Chromatic Dispersion", "Fluid Specular Highlights"],
+      typographyStyle: "Liquid Psychedelic Grotesque with High Contrast Extended Stems",
+      photographyStyle: "Macro liquid photography with high-intensity ultraviolet strobe illumination",
+      uiStyle: "Experimental Glassmorphic HUD, Liquid Navigation",
+      creativeInsights: {
+        distinctiveElements: "Hyper-saturated neon acid greens (#39FF14) and magenta (#FF00FF) reflecting across viscous chrome geometry.",
+        reusableDecisions: ["Interactive cursor displacement shaders", "Fluorescing dark mode UI boundaries", "Fluid hero illustrations"],
+        navrineTakeaways: "Controlled sensory overload creates unforgettable cultural gravity when anchored by crisp typography.",
+        recommendedClients: ["Music streaming apps", "Avant-garde apparel", "Creative tech studios"],
+        antiPatterns: ["Uncontrolled color bleeding without dark obsidian ground", "Excessive WebGL overhead on low-end devices"]
+      }
+    },
+    {
+      id: "y2k-futurism-cyber",
+      title: "Y2K Futurism: Cyber Optimism & Translucent Chrome",
+      desc: "Reflective bubble typography, translucent cyber hardware aesthetics, and high-gloss metallic surfaces resurrected for AI creator suites and spatial interfaces.",
+      category: "Aesthetic",
+      useCase: "Creator OS · Spatial UI · AI Tools",
+      moodClass: "mood-neoy2k",
+      palette: ["#4D8DFF", "#FF4FD8", "#E8E8FF", "#00F0FF", "#110B29"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Rising +212%",
+      image: "/images/02_Y2K_Futurism.png",
+      gallery: [
+        "/images/Y2K_futurism_cyber_design_aesthetic_20261017192315.jpg",
+        "/images/Y2K_futurism_cyber_design_aesthetic_20261017192315_2.jpg"
+      ],
+      visualTraits: ["Translucent Polycarbonate", "Bubble Specular Curves", "Electroluminescent Cyan", "Liquid Mercury Chrome"],
+      typographyStyle: "Rounded Extended Display Sans with Dot-Matrix Numerals",
+      photographyStyle: "Studio product photography with chromatic ring-light and translucent casing",
+      uiStyle: "Glass-Over-Dark Telemetry, Floating Bubble Nav",
+      creativeInsights: {
+        distinctiveElements: "Nostalgic millennial optimism filtered through modern high-fidelity PBR rendering.",
+        reusableDecisions: ["Rounded glossy action pills", "Translucent glass status cards", "Cyan cyber accents"],
+        navrineTakeaways: "Y2K works best when treated as tactile hardware industrial design rather than campy kitsch.",
+        recommendedClients: ["Next-gen creator platforms", "Audio workstations", "Web3 interfaces"],
+        antiPatterns: ["Illegible pixel fonts on low-DPI displays", "Gratuitous glitter overlays"]
+      }
+    },
+    {
+      id: "k-design-graphic-syntax",
+      title: "K-Design: Contemporary Korean Typographic Syntax",
+      desc: "Asymmetrical Hangul-Latin typographic grids, delicate editorial spacing, hyper-stylized character framing, and saturated micro-accents from Seoul's leading studios.",
+      category: "Visual Culture",
+      useCase: "Brand Identity · Editorial Poster · Album Packaging",
+      moodClass: "mood-asian-pop",
+      palette: ["#FF2A6D", "#05D9E8", "#F5F5F7", "#1E1E24", "#01012B"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Global Trend",
+      image: "/images/03_K-Design.png",
+      gallery: [
+        "/images/Korean_graphic_design_style_20261017192315.jpg",
+        "/images/Korean_graphic_design_style_20261017192315_2.jpg"
+      ],
+      visualTraits: ["Mixed Dual-Script Lockups", "Strict Asymmetric Grids", "Delicate Micro-Stamps", "Subtle High-Key Contrast"],
+      typographyStyle: "Korean Modern Sans paired with Contemporary Humanist Display Grotesque",
+      photographyStyle: "Clean studio editorial with sharp contrast and hyper-stylized fashion framing",
+      uiStyle: "Asymmetric Editorial Layout, High-Signal White Space",
+      creativeInsights: {
+        distinctiveElements: "Harmonious coexistence of complex Hangul syllabic blocks with strict Latin geometric layout rhythm.",
+        reusableDecisions: ["Vertical marginalia annotations", "Bilingual heading lockups", "High-contrast focal points"],
+        navrineTakeaways: "Cross-linguistic typographic discipline signals international cultural fluency and refined taste.",
+        recommendedClients: ["Lifestyle DTC brands", "Cosmetic houses", "Entertainment agencies"],
+        antiPatterns: ["Using dual script purely as decoration without grammatical or semantic coherence"]
+      }
+    },
+    {
+      id: "dreamscape-3d-surrealism",
+      title: "Dreamscape: Ethereal Spatial Surrealism & Atmosphere",
+      desc: "Suspended floating monuments, soft pastel atmospheric haze, serene oceanic reflections, and dreamlike metaphysical depth for wellness and contemplative brands.",
+      category: "Aesthetic",
+      useCase: "Wellness Tech · Spatial Audio · Luxury DTC",
+      moodClass: "mood-3d-surrealism",
+      palette: ["#E2D4F0", "#FFD1DC", "#AEC6CF", "#3D2B56", "#0E1428"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Rising +190%",
+      image: "/images/04_Dreamscape.png",
+      gallery: [
+        "/images/Ethereal_landscape_with_floating%E2%80%A6_20261017192315.jpg",
+        "/images/Ethereal_surreal_landscape_with_%E2%80%A6_20261017192315.jpg"
+      ],
+      visualTraits: ["Floating Geometric Monoliths", "Volumetric Atmospheric Fog", "Serene Water Planes", "Soft Pastel Iridescence"],
+      typographyStyle: "Lightweight High-Contrast Editorial Serif with Generous Tracking",
+      photographyStyle: "Metaphysical architectural CGI renders under diffused twilight illumination",
+      uiStyle: "Calm Minimal, Deep Blur Backdrops, Ambient Transitions",
+      creativeInsights: {
+        distinctiveElements: "Muted lavender (#E2D4F0) and rose-quartz (#FFD1DC) atmospheric gradients creating profound visual stillness.",
+        reusableDecisions: ["Ambient background particle drifts", "Spacious contemplative card layouts", "Subtle depth-of-field blurring"],
+        navrineTakeaways: "Emotional calm is cultivated through expansive visual scale and generous negative space.",
+        recommendedClients: ["Meditation & wellness apps", "Spatial computing software", "Luxury fragrances"],
+        antiPatterns: ["High-frequency UI noise or aggressive pop-ups over contemplative backdrops"]
+      }
+    },
+    {
+      id: "halftone-print-graphic",
+      title: "Halftone: Pop Print Screen & Mechanical Ink Dots",
+      desc: "Tactile risograph and vintage comic screen dots, deliberate CMYK misregistration, and bold primary color blocking celebrating physical printing limitations.",
+      category: "Visual Culture",
+      useCase: "Indie Publishing · Streetwear · Festival Merch",
+      moodClass: "mood-halftone",
+      palette: ["#FFE600", "#FF0055", "#00E5FF", "#111111", "#FAF7F2"],
+      strength: 3,
+      span: "span-2",
+      featured: true,
+      tag: "Print Resurgence",
+      image: "/images/05_Halftone.png",
+      gallery: [
+        "/images/Halftone_print_graphic_illustration_20261017192315.jpg",
+        "/images/Halftone_print_style_graphic_ill%E2%80%A6_20261017192315.jpg"
+      ],
+      visualTraits: ["Variable Dot Pitch Screens", "Offset Plate Misregistration", "Coarse Paper Grain", "Vibrant Process Inks"],
+      typographyStyle: "Bold Condensed Grotesque with Heavy Inktraps and Hand-set Stamp Text",
+      photographyStyle: "High-contrast posterized photo separations converted to coarse screening matrices",
+      uiStyle: "Zine Editorial, Tactile Borders, Paper-Texture Panels",
+      creativeInsights: {
+        distinctiveElements: "Celebrating print flaws: ink pooling and dot gain translated into interactive web components.",
+        reusableDecisions: ["Halftone shader gradients instead of smooth CSS linear-gradients", "Sticker badge tags", "High-contrast duotone palettes"],
+        navrineTakeaways: "Physical print constraints make digital web experiences feel tangible, artisanal, and authentic.",
+        recommendedClients: ["Indie record labels", "Streetwear brands", "Design conferences"],
+        antiPatterns: ["Low-resolution pixelated halftone filters that blur into generic grey mud"]
+      }
+    },
+    {
+      id: "hyperbloom-macro-botanicals",
+      title: "Hyperbloom: Saturated Botanical Macro & Organic Surrealism",
+      desc: "Luminescent translucent petals, high-specular dew droplets, and microscopic organic structures framed in cinematic studio lighting for beauty and bioscience.",
+      category: "Photography",
+      useCase: "Cosmetics · Biotech · Luxury Fragrance",
+      moodClass: "mood-hyperbloom",
+      palette: ["#FF1361", "#FFF800", "#54E346", "#140152", "#FFFFFF"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Rising +340%",
+      image: "/images/06_Hyperbloom.png",
+      gallery: [
+        "/images/Vibrant_macro_botanicals_floral_%E2%80%A6_20261017192315.jpg",
+        "/images/Vibrant_macro_botanicals_floral_%E2%80%A6_20261017192315_2.jpg"
+      ],
+      visualTraits: ["Translucent Cellular Petals", "Micro-Dew Optical Refraction", "Cinematic Rim Strobe", "Saturated Floral Pigment"],
+      typographyStyle: "Chiseled Transitional Serif paired with Clinical Clean Monospace",
+      photographyStyle: "Ultra-high magnification macro photography with focus stacking and direct rim flash",
+      uiStyle: "Bento Clean, Fluid Specular Highlights, High Key Monochrome Ground",
+      creativeInsights: {
+        distinctiveElements: "Electric magenta (#FF1361) and neon citrus (#FFF800) exploding through hyper-detailed organic cellular textures.",
+        reusableDecisions: ["Micro-zoom interaction on product shots", "Clean clinical badges balancing saturated imagery", "Luminescent button highlights"],
+        navrineTakeaways: "Nature magnified at cellular scale bridges high-science technical authority with lush organic luxury.",
+        recommendedClients: ["Skincare innovations", "Biotechnology platforms", "Luxury perfume brands"],
+        antiPatterns: ["Banal stock floral photography without deliberate studio lighting or optical magnification"]
+      }
+    },
+    {
+      id: "neo-brutalism-monolithic",
+      title: "Neo-Brutalism: Raw Concrete Geometry & Monolithic Form",
+      desc: "Unapologetic architectural massing, exposed geometric structural frameworks, high-contrast monochrome shadows, and heavy industrial presence.",
+      category: "Design Concept",
+      useCase: "Architecture Studios · Hardware Tech · Web3 Protocols",
+      moodClass: "mood-editorial-brutalism",
+      palette: ["#121212", "#D4D4D8", "#71717A", "#FF3B30", "#F4F4F5"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Structural Anchor",
+      image: "/images/07_Neo-Brutalism.png",
+      gallery: [
+        "/images/Neo-Brutalism_architectural_desi%E2%80%A6_20261017192315.jpg",
+        "/images/Neo-Brutalism_architectural_desi%E2%80%A6_20261017192315_2.jpg"
+      ],
+      visualTraits: ["Unfinished Cast Concrete Texture", "Deep Monolithic Shadows", "Exposed Framework Cantilevers", "Strict Hard-Edge Geometry"],
+      typographyStyle: "Ultra-heavy Architectural Sans paired with Dense Monospace Spec Tables",
+      photographyStyle: "Medium format black and white architectural capture with harsh midday raking light",
+      uiStyle: "Raw Structural Grids, Heavy 2px Solid Borders, Stark Contrast",
+      creativeInsights: {
+        distinctiveElements: "Grounded permanence: dense matte charcoal surfaces accented by an uncompromising emergency crimson (#FF3B30).",
+        reusableDecisions: ["Heavy structural dividers", "Monospace coordinate stamps", "Elimination of rounded decorative fluff"],
+        navrineTakeaways: "Brutalism builds instant trust for infrastructure products by displaying structural integrity without cosmetic deceit.",
+        recommendedClients: ["Architecture and civil studios", "Developer tooling", "High-security hardware"],
+        antiPatterns: ["Unreadable low-contrast gray text", "Pointless decorative distress filters"]
+      }
+    },
+    {
+      id: "neo-swiss-precision-grid",
+      title: "Neo-Swiss: Rationalist Grid Architecture & Precision Grotesque",
+      desc: "Surgical mathematical layout columns, deliberate white-space margins, unyielding typographer hierarchy, and bold primary accentuation.",
+      category: "Design Concept",
+      useCase: "Fintech · Developer Infrastructure · Design Systems",
+      moodClass: "mood-neo-swiss",
+      palette: ["#FF0000", "#111111", "#FFFFFF", "#2B2B2B", "#E5E5E5"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Perennial Standard",
+      image: "/images/08_Neo-Swiss.png",
+      gallery: [
+        "/images/Neo-Swiss_minimalist_graphic_design_20261017192315.jpg",
+        "/images/Minimalist_graphic_design_grid_l%E2%80%A6_20261017192315.jpg"
+      ],
+      visualTraits: ["Strict Mathematical Modular Grids", "Primary Vermilion Accents", "Hierarchical Number Stamping", "Uncompromised Legibility"],
+      typographyStyle: "Pure Swiss Grotesque (Helvetica / Neue Haas / Universal Sans) with Meticulous Kerning",
+      photographyStyle: "Monochrome architectural and geometric abstractions cropped with mathematical precision",
+      uiStyle: "Clean Modular Bento, 1px Hairline Framework, High Contrast",
+      creativeInsights: {
+        distinctiveElements: "Swiss international typographic style revitalized with responsive dynamic web layouts.",
+        reusableDecisions: ["Explicit numbered column headers", "Red anchor focal points", "Modular card systems"],
+        navrineTakeaways: "Rigid structure paradoxically unlocks creative freedom by establishing an immutable system of visual rules.",
+        recommendedClients: ["Institutional financial platforms", "Developer platforms", "Design tooling"],
+        antiPatterns: ["Arbitrary margin alignment that breaks the underlying mathematical grid"]
+      }
+    },
+    {
+      id: "synthwave-cyber-grid",
+      title: "Synthwave: Phosphor Neon Sun & Cyber-Grid Horizons",
+      desc: "Low-polygon wireframe terrain vanishing into a cadmium magenta sunset, nostalgic CRT bloom, scanlines, and 80s outrun electronic driving rhythm.",
+      category: "Aesthetic",
+      useCase: "Gaming · Music Production · Nightlife Identity",
+      moodClass: "mood-synthwave",
+      palette: ["#FF007F", "#7928CA", "#00F5D4", "#FFE600", "#0B001A"],
+      strength: 3,
+      span: "span-2",
+      featured: true,
+      tag: "Retro-Future",
+      image: "/images/09_Synthwave.png",
+      gallery: [
+        "/images/Synthwave_landscape_with_neon_su%E2%80%A6_20261017192315.jpg",
+        "/images/Synthwave_landscape_with_neon_su%E2%80%A6_20261017192315_2.jpg"
+      ],
+      visualTraits: ["Segmented Neon Sun Disc", "Perspective Wireframe Ground Plane", "CRT Scanline Vignette", "Cyan-Magenta Dual Glow"],
+      typographyStyle: "Extended Italicized Outrun Chrome Sans paired with Retro Terminal Mono",
+      photographyStyle: "Synthetic 3D ray-traced grid landscapes with volumetric neon fog and laser arrays",
+      uiStyle: "Dark Arcade HUD, Phosphor Glowing Borders, Scanline Overlays",
+      creativeInsights: {
+        distinctiveElements: "Nostalgic 1980s retro-futurism with modern high-frequency neon gradients and clean perspective grid lines.",
+        reusableDecisions: ["Horizon line divider gradients", "Phosphor glow hover states", "Dual-tone neon shadows"],
+        navrineTakeaways: "Outrun imagery triggers instant kinetic excitement and late-night focus states.",
+        recommendedClients: ["Gaming engines", "Synthesizer hardware brands", "Nightlife and festival promoters"],
+        antiPatterns: ["Excessive scanline animations that cause eye fatigue", "Muddy brown shadow tones"]
+      }
+    },
+    {
+      id: "vector-surrealism-geometry",
+      title: "Vector Surrealism: Impossible Geometry & High-Contrast Forms",
+      desc: "Escher-inspired impossible geometric stairs, clean flat color fills, optical illusion perspectives, and vector precision turning abstract math into visual poetry.",
+      category: "Design Concept",
+      useCase: "Fintech Explainers · SaaS Hero Graphics · Editorial Covers",
+      moodClass: "mood-vector-surrealism",
+      palette: ["#FF5964", "#35A7FF", "#FFE74C", "#386150", "#1D1E2C"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Rising +245%",
+      image: "/images/10_Vector-Surrealism.png",
+      gallery: [
+        "/images/Vector_shapes_impossible_archite%E2%80%A6_20261017192315.jpg",
+        "/images/Vector_surrealism_geometric_shap%E2%80%A6_20261017192315.jpg"
+      ],
+      visualTraits: ["Impossible Perspective Geometry", "Stark Flat Color Planes", "Isometric Optical Tricks", "Crisp Vector Contours"],
+      typographyStyle: "Geometric Architectural Sans with Sharp Angled Terminals",
+      photographyStyle: "Clean vector isometric rendering with stark geometric shadows and flat lighting",
+      uiStyle: "Geometric Bento, High Contrast Flat Tiles, Isometric Accents",
+      creativeInsights: {
+        distinctiveElements: "Brain-bending mathematical geometry rendered with cheerful, accessible Mediterranean primary palettes.",
+        reusableDecisions: ["Isometric explainer diagrams", "Geometric visual anchors", "Flat color segmentation"],
+        navrineTakeaways: "Complex technical abstractions become approachable when translated into clean geometric play.",
+        recommendedClients: ["Fintech protocols", "Cloud architecture explainers", "Editorial journals"],
+        antiPatterns: ["Unresolved perspective lines that look like accidental errors rather than deliberate paradoxes"]
+      }
+    },
     {
       id: "neo-y2k-interface",
       title: "Neo-Y2K Interface",
@@ -16,6 +306,7 @@ export const ATLAS_DATA = {
       span: "feature",
       featured: true,
       tag: "Rising +212%",
+      image: "/images/02_Y2K_Futurism.png",
     },
     {
       id: "vintage-pop-campaign",
@@ -27,6 +318,7 @@ export const ATLAS_DATA = {
       palette: ["#C97E4A", "#F3EAD7", "#8A4A2A", "#3A1A0A"],
       strength: 3,
       span: "span-3",
+      image: "/images/05_Halftone.png",
     },
     {
       id: "urban-night-photography",
@@ -38,6 +330,22 @@ export const ATLAS_DATA = {
       palette: ["#FFB84D", "#FF4FD8", "#050505", "#1A0E0A"],
       strength: 4,
       span: "span-3",
+      image: "/images/urban_night_photography.png",
+      gallery: [
+        "/images/urban_night_photography.png",
+        "/images/DClSvUwOCaXSyLk2rABMhD4m8qI.webp"
+      ],
+      visualTraits: ["Sodium-Vapor Amber Cast", "High-Grain 35mm Shutter Blur", "Wet Asphalt Speculars", "Neon Backlight Framing"],
+      typographyStyle: "Druk Wide Condensed with Raw Monospace Coordinates",
+      photographyStyle: "35mm analog street capture pushed +2 stops with natural tungsten and neon ambient illumination",
+      uiStyle: "Full Bleed Photo Panels, Amber Luminescent Micro-Badges",
+      creativeInsights: {
+        distinctiveElements: "Atmospheric warmth contrasting against cold obsidian rain-slicked city streets.",
+        reusableDecisions: ["Ambient light leak vignettes", "High-grain hero backdrops", "Sodium-amber accent tags"],
+        navrineTakeaways: "Street photography grounds high-tech brand systems in tangible cultural grit.",
+        recommendedClients: ["Underground music labels", "Streetwear capsule releases", "Nightlife discovery apps"],
+        antiPatterns: ["Over-smoothing noise reductions that destroy 35mm film grain"]
+      }
     },
     {
       id: "cyber-street-identity",
@@ -49,6 +357,7 @@ export const ATLAS_DATA = {
       palette: ["#4D8DFF", "#B8FF4D", "#050505", "#1A0A2B"],
       strength: 3,
       span: "span-2",
+      image: "/images/09_Synthwave.png",
     },
     {
       id: "cool-blue-minimal-saas",
@@ -60,6 +369,7 @@ export const ATLAS_DATA = {
       palette: ["#4D8DFF", "#F3F5FA", "#D8E4FF", "#1A2438"],
       strength: 3,
       span: "span-2",
+      image: "/images/08_Neo-Swiss.png",
     },
     {
       id: "chrome-future-poster",
@@ -71,6 +381,7 @@ export const ATLAS_DATA = {
       palette: ["#D8D8D8", "#777777", "#F0F0F0", "#555555"],
       strength: 4,
       span: "span-2",
+      image: "/images/01_Acidwave.png",
     },
     {
       id: "asian-pop-music-visual",
@@ -82,6 +393,7 @@ export const ATLAS_DATA = {
       palette: ["#FF4FD8", "#FFB84D", "#2B0A1F", "#3D1A2E"],
       strength: 4,
       span: "span-3",
+      image: "/images/03_K-Design.png",
     },
     {
       id: "premium-dark-dashboard",
@@ -93,6 +405,691 @@ export const ATLAS_DATA = {
       palette: ["#0A0A0C", "#B8FF4D", "#A8A8A0", "#15151A"],
       strength: 3,
       span: "span-3",
+      image: "/images/07_Neo-Brutalism.png",
+    },
+    {
+      id: "tactile-brutalism-monolithic",
+      title: "Tactile Brutalism: Monolithic Physicality & Raw Architecture",
+      desc: "High-contrast architectural massing, cast concrete textures, and unadorned structural frames translating physical permanence into digital experiences.",
+      category: "Design Concept",
+      useCase: "Architecture Studios · Hardware Tech · Web3 Protocols",
+      moodClass: "mood-editorial-brutalism",
+      palette: ["#121212", "#D4D4D8", "#71717A", "#FF3B30", "#F4F4F5"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Structural Standard",
+      image: "/images/goated/editorial_brutalism.jpg",
+      gallery: [
+        "/images/goated/editorial_brutalism.jpg",
+        "/images/goated/construction_grids.jpg"
+      ],
+      visualTraits: ["Cast Concrete Texture", "Deep Monolithic Shadows", "Emergency Crimson Accents", "Exposed Framework Cantilevers"],
+      typographyStyle: "Ultra-heavy Architectural Sans paired with Dense Monospace Spec Tables",
+      photographyStyle: "Medium format black and white architectural capture with harsh midday raking light",
+      uiStyle: "Raw Structural Grids, Heavy 2px Solid Borders, Stark Contrast",
+      creativeInsights: {
+        distinctiveElements: "Grounded permanence: dense matte charcoal surfaces accented by an uncompromising emergency crimson (#FF3B30).",
+        reusableDecisions: ["Heavy structural dividers", "Monospace coordinate stamps", "Elimination of rounded decorative fluff"],
+        navrineTakeaways: "Brutalism builds instant trust for infrastructure products by displaying structural integrity without cosmetic deceit.",
+        recommendedClients: ["Architecture and civil studios", "Developer tooling", "High-security hardware"],
+        antiPatterns: ["Unreadable low-contrast gray text", "Pointless decorative distress filters"]
+      }
+    },
+    {
+      id: "kinetic-monospace-grid",
+      title: "Kinetic Monospace: Generative Grid Telemetry & Real-Time Data",
+      desc: "Sub-pixel telemetry lines, active coordinate tickers, and high-frequency monospace typography engineering deep software density for algorithmic platforms.",
+      category: "Product UI",
+      useCase: "AI Infrastructure · Algorithmic Trading · Developer Systems",
+      moodClass: "mood-dark-dashboard",
+      palette: ["#0B0E14", "#4D8DFF", "#B8FF4D", "#8B949E", "#F0F6FC"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "System Signal",
+      image: "/images/navrine_kinetic_monospace.png",
+      gallery: [
+        "/images/navrine_kinetic_monospace.png",
+        "/images/goated/ascii_1791024292883.jpg"
+      ],
+      visualTraits: ["Sub-pixel Wireframes", "Live Telemetry Tickers", "Phosphor Cyan Data Indicators", "Monospace Coordinate Badges"],
+      typographyStyle: "JetBrains Mono paired with Neutral Engineering Sans",
+      photographyStyle: "High-contrast synthetic interface visualization with procedural raycasting",
+      uiStyle: "Glass-Over-Dark Telemetry, Floating Micro-Stats, Coordinate Rails",
+      creativeInsights: {
+        distinctiveElements: "Dense visual information architecture structured with razor-sharp 1px coordinate guides.",
+        reusableDecisions: ["Live data ticker rails", "Sub-pixel grid dividers", "Monospace metric labels"],
+        navrineTakeaways: "Density implies capability; when organized with disciplined typography, complex screens feel authoritative rather than overwhelming.",
+        recommendedClients: ["Financial infrastructure", "Developer tooling", "Cloud telemetry dashboards"],
+        antiPatterns: ["Gratuitous flashing animations that distract from critical metrics"]
+      }
+    },
+    {
+      id: "thermal-spectral-imaging",
+      title: "Thermal Spectral Imaging: Infrared False-Color & Heat Radiance",
+      desc: "Infrared thermal spectroscopy, ultra-saturated gradient maps, and false-color heat dissipation modeling energy flow for technical and experimental brands.",
+      category: "Photography",
+      useCase: "Climate Tech · Experimental Fashion · Audio Engineering",
+      moodClass: "mood-thermal",
+      palette: ["#0000FF", "#8000FF", "#FF007F", "#FFFF00", "#FFFFFF"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Rising +310%",
+      image: "/images/goated/thermal_heatmap_1791024341099.jpg",
+      gallery: [
+        "/images/goated/thermal_heatmap_1791024341099.jpg",
+        "/images/night_vision.png"
+      ],
+      visualTraits: ["False-Color Radiance", "Thermal Gradient Mapping", "Infrared Heat Contours", "High Specular Saturation"],
+      typographyStyle: "Technical Monospace with Calibrated Temperature Readouts",
+      photographyStyle: "Longwave infrared thermal radiometry and FLIR spectral captures",
+      uiStyle: "Spectral Heatmap Overlays, Telemetry Badges, Dark Ground",
+      creativeInsights: {
+        distinctiveElements: "Vibrant chromatic thermal spectrum illuminating invisible energetic phenomena.",
+        reusableDecisions: ["Spectral heat map indicators", "Thermal false-color hover states", "Infrared boundary glows"],
+        navrineTakeaways: "Visualizing invisible physics transforms cold data into emotional, visceral storytelling.",
+        recommendedClients: ["Climate intelligence platforms", "Performance sportswear", "Sensory hardware brands"],
+        antiPatterns: ["Random rainbow gradients without clear scalar temperature calibration"]
+      }
+    },
+    {
+      id: "gen-x-soft-club",
+      title: "Gen-X Soft Club: 90s Ambient Rave & Muted Electronic Nostalgia",
+      desc: "Blurry twilight photography, subdued grey-taupe backdrops, and understated typographic restraint evoking early UK ambient dub and downtempo electronic labels.",
+      category: "Visual Culture",
+      useCase: "Independent Music · Editorial Publishing · Footwear",
+      moodClass: "mood-genx-soft-club",
+      palette: ["#232120", "#7D7873", "#C2BCB3", "#E3DED8", "#4A5859"],
+      strength: 3,
+      span: "span-2",
+      featured: true,
+      tag: "Resurgent Sound",
+      image: "/images/genx_soft_club_riso.png",
+      gallery: [
+        "/images/genx_soft_club_riso.png",
+        "/images/genx_soft_club_original.png",
+        "/images/taste/taste_consuming.jpg"
+      ],
+      visualTraits: ["Subtle Motion Blur", "Muted Taupe Grayscale", "Understated Typography", "Atmospheric Haze"],
+      typographyStyle: "Neutral European Grotesque with Delicate Letterspacing",
+      photographyStyle: "35mm film capture with slow shutter speed under diffused warehouse lighting",
+      uiStyle: "Minimal Editorial, Generous Breathing Room, Restrained Palette",
+      creativeInsights: {
+        distinctiveElements: "Quiet contemplation within club culture: moving away from neon overload toward warm analog stillness.",
+        reusableDecisions: ["Understated monochromatic palette", "Muted photographic backdrops", "Generous editorial white space"],
+        navrineTakeaways: "Subtlety cuts through noise faster than shouting in an oversaturated visual landscape.",
+        recommendedClients: ["Boutique audio manufacturers", "Independent record labels", "Minimalist lifestyle apparel"],
+        antiPatterns: ["Adding heavy artificial neon elements that break the muted 90s mood"]
+      }
+    },
+    {
+      id: "baugasm-liquid-motion",
+      title: "Baugasm Liquid Motion: Chromatic Viscosity & Fluid Poster Geometry",
+      desc: "Hypnotic high-viscosity liquid folds, deep ultraviolet gradients, and flowing organic contours bridging poster design with interactive 3D WebGL experiences.",
+      category: "Aesthetic",
+      useCase: "Music Festivals · Creative Agency Branding · Spatial Computing",
+      moodClass: "mood-baugasm",
+      palette: ["#8A2BE2", "#FF007F", "#00F5D4", "#FFE600", "#080014"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Fluid Movement",
+      image: "/images/goated/baugasm_1791024256003.jpg",
+      gallery: [
+        "/images/goated/baugasm_1791024256003.jpg",
+        "/images/Melting_neon_colored_fluid_shapes_20261017192315.jpg"
+      ],
+      visualTraits: ["Viscous Liquid Folds", "Deep Violet-to-Cyan Gradients", "Specular Ripple Highlights", "Generative Organic Curvature"],
+      typographyStyle: "Experimental High-Contrast Display Serif with Extended Fluid Terminals",
+      photographyStyle: "Procedural 3D fluid simulation with volumetric caustic lighting",
+      uiStyle: "Fluid Shaders, Dynamic Cursor Displacement, Ambient Canvas",
+      creativeInsights: {
+        distinctiveElements: "High-viscosity metallic liquid drapery rendered with vibrant multi-spectral refraction.",
+        reusableDecisions: ["Organic fluid hero backdrops", "Viscous hover state morphs", "Iridescent edge speculars"],
+        navrineTakeaways: "Fluid forms evoke effortless luxury and boundless digital imagination.",
+        recommendedClients: ["Creative tech studios", "Festival identities", "Next-gen spatial interfaces"],
+        antiPatterns: ["Static low-resolution JPG textures without proper lighting depth"]
+      }
+    },
+    {
+      id: "commuters-retro-futurist-riso-print-cyberpunk-transit",
+      title: "Neo-Kyoto Transit: Monolithic Vacuum Hyperloop Architecture",
+      desc: "Deliberate mechanical ink misregistration, vibrant dual-plate risograph separations (cobalt & neon fluorescent pink), and architectural perspective lines exploring futuristic urban transit and commuter psychology.",
+      category: "Visual Culture",
+      useCase: "Album Artwork · Editorial Print · Spatial Transit Posters",
+      moodClass: "mood-halftone",
+      palette: ["#1B14AC", "#FF1E82", "#FFE600", "#0F0C2D", "#FAF7F2"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Studio Specimen 044",
+      image: "/images/navrine_riso_commuters.png",
+      gallery: [
+        "/images/navrine_riso_commuters.png",
+        "/images/05_Halftone.png"
+      ],
+      visualTraits: [
+        "Mechanical Risograph Plate Misregistration",
+        "High-Density Halftone Screen Angles",
+        "Dual-Plate Inking (Electric Cobalt & Riso Pink)",
+        "Perspective Transit Vanishing Geometry"
+      ],
+      typographyStyle: "Chunky Monospace Technical Stamp paired with Extended Display Sans",
+      photographyStyle: "Macro risograph paper texture capture highlighting fiber tooth and ink absorption",
+      uiStyle: "Zine Grid, High-Contrast Borders, Paper-Texture Backdrop",
+      creativeInsights: {
+        distinctiveElements: "Uncompromising contrast between high-speed digital transit themes and tactile, imperfect analogue printing mechanics.",
+        reusableDecisions: [
+          "Simulating two-ink color separation over neutral unbleached paper",
+          "Using halftone dot gradients instead of procedural CSS blur",
+          "Architectural one-point perspective framing to convey velocity"
+        ],
+        navrineTakeaways: "Physical print limitations elevate digital screens by introducing deliberate imperfections that break algorithmic sterility.",
+        recommendedClients: [
+          "Independent record labels",
+          "Urban mobility & transit startups",
+          "Contemporary art & design biennials"
+        ],
+        antiPatterns: [
+          "Generic halftone overlays that ignore physical plate angle physics",
+          "Over-saturating digital colors without respecting ink transparency"
+        ]
+      }
+    },
+    {
+      id: "blob-tracking",
+      title: "Blob Tracking: Computer Vision Fluid Dynamics & Generative Particle Simulation",
+      desc: "Real-time optical flow tracking, viscous mercury-chrome metaballs, interactive fluid simulation shaders, and high-velocity neon particle trajectories connecting computer vision laboratory telemetry with avant-garde interactive installations.",
+      category: "Aesthetic",
+      useCase: "Interactive Installations · Creative Tech UI · Generative Brand OS",
+      moodClass: "mood-blob",
+      palette: ["#FF4FD8", "#FFB84D", "#4D8DFF", "#00F0FF", "#07080D"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Generative Lab",
+      image: "/images/blob_tracking.png",
+      gallery: [
+        "/images/blob_tracking.png",
+        "/images/blob_tracking.jpg"
+      ],
+      visualTraits: ["Metaball Liquid Viscosity", "Computer Vision Bounding Reticles", "Optical Flow Velocity Vectors", "Sub-Pixel Telemetry Coordinates"],
+      typographyStyle: "Geist Mono with High-Precision Floating-Point Coordinates",
+      photographyStyle: "Macro high-speed Schlieren optical flow photography and volumetric fluid sim",
+      uiStyle: "Interactive Canvas, Dynamic Particle HUD, Reactive Cursor Fields",
+      creativeInsights: {
+        distinctiveElements: "Liquid mercury metaballs colliding and coalescing in real time, overlaid with razor-sharp computer vision tracking vectors and magenta-to-cobalt kinetic particles.",
+        reusableDecisions: ["Interactive cursor displacement shaders", "Real-time optical bounding boxes on hover", "Floating particle telemetry coordinates"],
+        navrineTakeaways: "Marrying organic fluid unpredictability with mathematical tracking precision produces a sense of living, responsive software.",
+        recommendedClients: ["Creative tech studios", "Interactive WebGL agencies", "Spatial computing platforms"],
+        antiPatterns: ["Static low-res gradient shapes without true viscous physics or tracking logic"]
+      }
+    },
+    {
+      id: "indie-sleaze",
+      title: "Indie Sleaze: Direct Flash Realism & Lo-Fi Nightlife Nostalgia",
+      desc: "Harsh on-camera xenon flash, deliberate motion blur, high-ISO 35mm grain, and unpolished after-party hedonism rebelling against sanitized corporate minimalism and algorithmic polish.",
+      category: "Photography",
+      useCase: "Nightlife Campaigns · Streetwear Lookbooks · Music Visuals",
+      moodClass: "mood-street",
+      palette: ["#050505", "#FF4FD8", "#F3EAD7", "#FFB84D", "#1C1418"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Cultural Rebound",
+      image: "/images/indie_sleaze.png",
+      gallery: [
+        "/images/indie_sleaze.png",
+        "/images/indie_sleaze.jpg"
+      ],
+      visualTraits: ["Direct Harsh Xenon Strobe", "Party Motion Shutter Drag", "Heavy Analog 35mm Grain", "High-Contrast Blown Highlights"],
+      typographyStyle: "Distressed Sans Serif & Photocopied Zine Stencils",
+      photographyStyle: "Handheld compact 35mm point-and-shoot with fixed direct strobe",
+      uiStyle: "Raw Cut-and-Paste Collage, Sticker Badges, Inverted Dark Mode",
+      creativeInsights: {
+        distinctiveElements: "Uncompromising direct flash creating blown-out specular skin highlights, deep vignette drop-offs, and sweat-soaked nightlife energy.",
+        reusableDecisions: ["Direct flash product hero photography", "Sticker-style metadata badges with rough borders", "Deliberate motion blur transitions"],
+        navrineTakeaways: "Imperfection creates trust: when everything online looks AI-polished, raw flash and grain signal undeniable human presence.",
+        recommendedClients: ["Avant-garde streetwear", "Indie record labels", "Nightclub & festival identities"],
+        antiPatterns: ["Faking analog grain with cheap procedural noise filters that don't respect exposure values"]
+      }
+    },
+    {
+      id: "local-heritage-future",
+      title: "Local Heritage Future: Contemporary Batik Geometry & Cultural Modernism",
+      desc: "Procedural vector translation of ancient Indonesian batik motifs (Parang, Kawung, Megamendung), earthy sienna-copper palettes anchored by futuristic typographic syntax, bridging ancestral craft with speculative UI.",
+      category: "Visual Culture",
+      useCase: "Regional Tech Platforms · Contemporary Heritage DTC · Cultural Diplomacy",
+      moodClass: "mood-local",
+      palette: ["#3A1F0A", "#6B3A1A", "#B8804A", "#F3EAD7", "#1E120A"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Ancestral Modernism",
+      image: "/images/local_heritage_future.png",
+      gallery: [
+        "/images/local_heritage_future.png",
+        "/images/local_heritage_future.jpg"
+      ],
+      visualTraits: ["Procedural Batik Parang Vectors", "Wax-Resist Canting Bleed Simulation", "High-Contrast Copper Stamps", "Bilingual Editorial Syntax"],
+      typographyStyle: "Contemporary Humanist Serif paired with Monumental Latin-Jawi Display",
+      photographyStyle: "Warm directional golden-hour lighting across tactile hand-woven textiles",
+      uiStyle: "Architectural Grid, Warm Earth Tones, High-Signal Cream Typography",
+      creativeInsights: {
+        distinctiveElements: "Sacred diagonal Parang geometry and circular Kawung tessellations reimagined as precision vector infrastructure in warm copper, sienna, and cream.",
+        reusableDecisions: ["Batik-derived grid partitions for modular layouts", "Warm earth palettes (#3A1F0A, #B8804A) contrasting against crisp cream type", "Bilingual cultural stamps for authenticity"],
+        navrineTakeaways: "Cultural heritage is not a static museum relic; it is an active, living design system ready to power the next generation of global interfaces.",
+        recommendedClients: ["Southeast Asian tech platforms", "Contemporary luxury craft houses", "Cultural institutions & design biennials"],
+        antiPatterns: ["Superficial ethnic clipart that trivializes sacred motif meanings or sacred ceremonial rules"]
+      }
+    },
+    {
+      id: "frutiger-aero",
+      title: "Frutiger Aero: Glossy Ecological Optimism & Translucent UI",
+      desc: "Mid-2000s humanist optimism pairing luminous cerulean skies, lush rolling hills, floating crystal water droplets, and aqua-glass skeuomorphism with bright humanist typography.",
+      category: "Aesthetic",
+      useCase: "Consumer OS · Climate Apps · Nostalgic Web Experiences",
+      moodClass: "mood-frutiger-aero",
+      palette: ["#00A8FF", "#55E6C1", "#7BED9F", "#FFFFFF", "#0A3D62"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Rising +240%",
+      image: "/images/frutiger_aero.png",
+      gallery: [
+        "/images/frutiger_aero.png",
+        "/images/frutiger_aero.jpg"
+      ],
+      visualTraits: ["Translucent Aquatic Glass", "Suspended Water Droplets", "Cerulean-to-Emerald Horizons", "Skeuomorphic Specular Pills"],
+      typographyStyle: "Clean Humanist Sans (Frutiger / Segoe / Myriad) with Soft Glows",
+      photographyStyle: "Wide-angle sunlit nature macro with hyper-clear sky & water refraction",
+      uiStyle: "Glossy Glass Cards, Aqua Pills, Floating Eco Orbs",
+      creativeInsights: {
+        distinctiveElements: "Unapologetic environmental techno-optimism combining organic green landscapes with crystal-clear polycarbonate refraction.",
+        reusableDecisions: ["High-key sky-to-grass atmospheric backdrops", "Refractive aquatic specular highlights on buttons", "Floating translucent glass spheres"],
+        navrineTakeaways: "After a decade of sterile flat dark mode, users respond emotionally to luminous depth, water, and hopeful ecological imagery.",
+        recommendedClients: ["Clean energy startups", "Audio & consumer hardware", "Next-gen social platforms"],
+        antiPatterns: ["Muddy low-contrast gradients or cluttered Windows Vista era bevels without crisp spacing"]
+      }
+    },
+    {
+      id: "vectorheart",
+      title: "Vectorheart: Late-90s Aerodynamic Speed & Diagonal Futurism",
+      desc: "Razor-sharp diagonal vector planes, overlapping chevrons, and high-contrast aerodynamic telemetry inspired by late-90s anti-gravity racing UI and Y2K graphic manuals.",
+      category: "Aesthetic",
+      useCase: "Performance Footwear · Racing Telemetry · Electronic Music",
+      moodClass: "mood-vectorheart",
+      palette: ["#00D2D3", "#2E86DE", "#FF9F43", "#101820", "#F5F6FA"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Archival Revival",
+      image: "/images/vectorheart.png",
+      gallery: [
+        "/images/vectorheart.png",
+        "/images/vectorheart.jpg"
+      ],
+      visualTraits: ["45° Aerodynamic Chevrons", "Hard-Edged Vector Planes", "High-Contrast Teal & Amber", "Telemetry Speed Stripes"],
+      typographyStyle: "Condensed Industrial Grotesque with Slanted Italic Numerals",
+      photographyStyle: "Clean studio silhouettes masked inside razor-sharp diagonal vector cutouts",
+      uiStyle: "Angled HUD Tabs, Kinetic Progress Bars, High-Contrast Badges",
+      creativeInsights: {
+        distinctiveElements: "Uncompromising angular momentum built from flat razor-sharp vector wedges rather than soft rounded cards.",
+        reusableDecisions: ["45-degree clipped corner containers", "Diagonal stripe speed indicators", "Teal-cobalt-tangerine high-energy accents"],
+        navrineTakeaways: "Sharp angular geometry instantly communicates velocity and precision engineering in a sea of identical 16px rounded rectangles.",
+        recommendedClients: ["Performance sportswear", "Gaming & simulation studios", "Mobility & motorsport brands"],
+        antiPatterns: ["Overusing diagonal cuts until body copy becomes unreadable"]
+      }
+    },
+    {
+      id: "metalheart",
+      title: "Metalheart: Y2K Cybernetic Chrome & Technical Crosshairs",
+      desc: "Polished liquid-silver organic thorns and tribal 3D meshes suspended over electric cobalt voids, annotated with crimson technical crosshairs and wireframe blueprint circles.",
+      category: "Aesthetic",
+      useCase: "Electronic Labels · Underground Apparel · 3D Motion Titles",
+      moodClass: "mood-metalheart",
+      palette: ["#0047FF", "#E6ECF5", "#FF2E4C", "#0B0E17", "#8F9BB3"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Club Spec 01",
+      image: "/images/metalheart.png",
+      gallery: [
+        "/images/metalheart.png",
+        "/images/metalheart.jpg"
+      ],
+      visualTraits: ["Liquid Chrome Thorn Meshes", "Cobalt-Black Atmospheric Glow", "Crimson Technical Crosshairs", "Wireframe Target Circles"],
+      typographyStyle: "Extended Cyber Sans paired with Micro Stencil Diagram Labels",
+      photographyStyle: "Studio 3D raytraced chrome sculptures with harsh directional rim lighting",
+      uiStyle: "HUD Crosshair Overlays, High-Contrast Cobalt Fields, Monospace Metadata",
+      creativeInsights: {
+        distinctiveElements: "Colliding organic metallic thorns with ultra-fine architectural CAD crosshairs and cobalt blue depth.",
+        reusableDecisions: ["Fine 1px crimson crosshair anchors on corners", "Mirrored chrome hero sculptures over cobalt gradients", "Micro-coordinate callout lines"],
+        navrineTakeaways: "Metalheart succeeds when violent metallic energy is disciplined by surgical diagram hairlines.",
+        recommendedClients: ["Experimental electronic artists", "Avant-garde fashion", "3D motion & VFX studios"],
+        antiPatterns: ["Blurry low-res chrome meshes without crisp CAD line contrast"]
+      }
+    },
+    {
+      id: "1-bit-dither",
+      title: "1-Bit Dither: Pure Binary Halftone & Bitmap Modulation",
+      desc: "Stripping photography and 3D renders down to pure binary black-and-white Bayer or Floyd-Steinberg dot matrices with zero intermediate greys for unmistakable tactile rigor.",
+      category: "Visual Culture",
+      useCase: "Editorial Zines · Hardware UI · Automotive & Product Posters",
+      moodClass: "mood-1-bit-dither",
+      palette: ["#0A0A0A", "#F4F3EE", "#B5B4AE", "#1E1E1E"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Rising +195%",
+      image: "/images/one_bit_dither.png",
+      gallery: [
+        "/images/one_bit_dither.png",
+        "/images/one_bit_dither.jpg"
+      ],
+      visualTraits: ["Ordered Bayer Matrix Dots", "Zero Intermediate Greys", "Archival Cream Ground", "Retro Macintosh Bitmap Frame"],
+      typographyStyle: "Crisp Pixel Bitmap Display paired with System Monospace",
+      photographyStyle: "High-contrast 3D Cycles renders or portraits processed through custom 1-bit dither shaders",
+      uiStyle: "Binary High-Contrast Grids, Crisp 1px Borders, Bitmap Status Icons",
+      creativeInsights: {
+        distinctiveElements: "Turning smooth gradients and complex 3D automotive renders into razor-sharp binary dot patterns that read like physical print.",
+        reusableDecisions: ["1-bit dithered hero imagery on warm paper (#F4F3EE)", "Pure monochrome hover inversions", "Pixelated bitmap coordinate borders"],
+        navrineTakeaways: "Extreme tonal constraint makes generic CGI or stock photography immediately proprietary and unforgettable.",
+        recommendedClients: ["Developer hardware brands", "Independent art publishers", "Experimental design studios"],
+        antiPatterns: ["Compressing dithered assets with lossy JPEG artifacts that smear crisp pixel dots"]
+      }
+    },
+    {
+      id: "naive-design",
+      title: "Naive Design: Hand-Drawn Craft & Anti-Corporate Charm",
+      desc: "Deliberately imperfect wobbly ink outlines, quirky snack-label mascots, and childlike cut-paper warmth rejecting sterile corporate vector minimalism.",
+      category: "Brand System",
+      useCase: "Beverage & Snack CPG · Indie Coffee · Gen-Z Lifestyle DTC",
+      moodClass: "mood-naive-design",
+      palette: ["#FF5E3A", "#FFD60A", "#2EC4B6", "#FAF3E0", "#1A1A1A"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Gen-Z Shift",
+      image: "/images/naive_design.png",
+      gallery: [
+        "/images/naive_design.png",
+        "/images/naive_design.jpg"
+      ],
+      visualTraits: ["Wobbly Hand-Inked Outlines", "Folk Mascot Characters", "Cut-Paper Sticker Collage", "Warm Unbleached Cream Ground"],
+      typographyStyle: "Quirky Hand-Lettered Display Serif with Irregular Baseline Rhythm",
+      photographyStyle: "Direct daylight tabletop product shots accented with doodle sticker overlays",
+      uiStyle: "Sticker-Pack Badges, Hand-Drawn Dividers, Warm Paper Cards",
+      creativeInsights: {
+        distinctiveElements: "Human touch as competitive moat: crooked ink strokes and playful animal mascots signal warmth in an era of AI uniformity.",
+        reusableDecisions: ["Hand-drawn mascot badges on packaging and hero cards", "Warm cream canvas (#FAF3E0) with coral and canary accents", "Imperfect brush-ink border frames"],
+        navrineTakeaways: "Perfection is forgettable; emotional, slightly awkward human drawing makes products instantly lovable.",
+        recommendedClients: ["Specialty coffee & bakeries", "Functional beverage startups", "Creative community apps"],
+        antiPatterns: ["Over-polishing hand drawings into symmetrical corporate vector curves"]
+      }
+    },
+    {
+      id: "biopunk-solarpunk",
+      title: "Biopunk & Solarpunk: Living Bio-Glass & Ecological Futurism",
+      desc: "Speculative synthesis of glowing cyan bio-vials, moss-covered solar architecture, and translucent living glass capsules modeling regenerative futures.",
+      category: "Aesthetic",
+      useCase: "Biotech Platforms · Climate Hardware · Speculative Brand Worlds",
+      moodClass: "mood-biopunk-solarpunk",
+      palette: ["#0F3D2E", "#2EF2AA", "#E9FF70", "#081C15", "#D8F3DC"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Speculative Lab",
+      image: "/images/biopunk_solarpunk.png",
+      gallery: [
+        "/images/biopunk_solarpunk.png",
+        "/images/biopunk_solarpunk.jpg"
+      ],
+      visualTraits: ["Bioluminescent Cyan Spores", "Botanical Glass Capsules", "Sunlit Chlorophyll Refraction", "Organic-Synthetic Symbiosis"],
+      typographyStyle: "Organic Humanist Sans paired with Laboratory Specimen Monospace",
+      photographyStyle: "Macro glass terrarium photography with backlit emerald moss and lime sun flares",
+      uiStyle: "Translucent Bio-Panels, Cellular Status Gauges, Deep Forest Dark Mode",
+      creativeInsights: {
+        distinctiveElements: "Fusing clinical glass laboratory precision with thriving moss, spores, and warm ecological daylight.",
+        reusableDecisions: ["Deep forest obsidian (#081C15) with bioluminescent mint (#2EF2AA)", "Curved bio-dome framing", "Specimen taxonomy labels"],
+        navrineTakeaways: "Biotech and climate interfaces feel alive when nature is treated as co-designer rather than sterile background.",
+        recommendedClients: ["Synthetic biology startups", "Clean climate platforms", "Botanical skincare labs"],
+        antiPatterns: ["Toxic neon sci-fi tropes that feel dystopian instead of regenerative"]
+      }
+    },
+    {
+      id: "psx-low-poly",
+      title: "PSX Low-Poly: Retro 32-Bit Ambience & Lo-Fi Interiors",
+      desc: "First-generation 32-bit console geometry, unfiltered pixelated textures, and warm nostalgic apartment lighting creating calm, atmospheric virtual spaces.",
+      category: "Aesthetic",
+      useCase: "Indie Games · Audio Visualizers · Ambient Web Worlds",
+      moodClass: "mood-psx-low-poly",
+      palette: ["#2B2D42", "#F4A261", "#E76F51", "#8D99AE", "#14151F"],
+      strength: 3,
+      span: "span-2",
+      featured: true,
+      tag: "Lo-Fi 3D",
+      image: "/images/psx_low_poly.png",
+      gallery: [
+        "/images/psx_low_poly.png",
+        "/images/psx_low_poly.jpg"
+      ],
+      visualTraits: ["Chunky Faceted Polygons", "Nearest-Neighbor Pixel Textures", "Warm CRT Dusk Bounce", "Affine Texture Nostalgia"],
+      typographyStyle: "90s Console Menu Pixel Font paired with Compact Technical Sans",
+      photographyStyle: "Low-resolution 3D viewport renders with warm golden-hour shadow baking",
+      uiStyle: "Console HUD Frames, Crisp Pixel Borders, Ambient Audio Toggles",
+      creativeInsights: {
+        distinctiveElements: "Unfiltered low-poly geometry bathed in warm evening apartment light evokes deep childhood calm and focus.",
+        reusableDecisions: ["Nearest-neighbor unfiltered 3D material textures", "Warm amber-coral dusk lighting over slate walls", "Interactive ambient scene viewports"],
+        navrineTakeaways: "Deliberately low-polygon craft carries far more soul and atmosphere than sterile photorealistic CGI.",
+        recommendedClients: ["Indie game studios", "Lo-fi music channels", "Focus & study software"],
+        antiPatterns: ["Smoothing low-poly models with modern anti-aliasing that destroys crisp retro edges"]
+      }
+    },
+    {
+      id: "retrofuturism",
+      title: "Retrofuturism: Mid-Century Atomic Optimism & 90s Box Art",
+      desc: "Brushed chrome rocket fins, glossy tangerine spheres, atomic orbital rings, and 1990s physical software box typography celebrating bold, tactile futures.",
+      category: "Aesthetic",
+      useCase: "Hardware Packaging · Creative Software · Launch Campaigns",
+      moodClass: "mood-retrofuturism",
+      palette: ["#FF6B35", "#004E89", "#F7C59F", "#EFEFD0", "#1A1423"],
+      strength: 3,
+      span: "span-2",
+      featured: true,
+      tag: "Tactile Era",
+      image: "/images/retrofuturism.png",
+      gallery: [
+        "/images/retrofuturism.png",
+        "/images/retrofuturism.jpg"
+      ],
+      visualTraits: ["Atomic Orbital Rings", "Brushed Chrome Fins", "90s Box-Art Perspective Grids", "Glossy Tangerine Spheres"],
+      typographyStyle: "Geometric Space-Age Display paired with Classic 90s Editorial Serif",
+      photographyStyle: "Studio tabletop packaging shots with crisp specular highlights and cobalt gradients",
+      uiStyle: "Tactile Physical-Box Badges, Atomic Dividers, Warm Cream Canvas",
+      creativeInsights: {
+        distinctiveElements: "Bridging 1960s Space Age chrome optimism with 1990s physical boxed-software pride and tactile ownership.",
+        reusableDecisions: ["Cobalt-to-cream horizon gradients", "Glossy tangerine accent spheres", "Physical boxed-edition metadata stamps"],
+        navrineTakeaways: "Software feels valuable and permanent when presented with the craft of physical industrial packaging.",
+        recommendedClients: ["Audio plugin developers", "Creative desktop tools", "Hardware synth makers"],
+        antiPatterns: ["Flat generic retro clipart lacking specular material lighting"]
+      }
+    },
+    {
+      id: "risograph-cartography",
+      title: "Risograph Cartography: Duotone Topographic Field Print",
+      desc: "Real elevation contour maps and coastal archipelagos printed in misaligned duotone navy and crimson riso inks, layered with latitude-longitude field telemetry.",
+      category: "Visual Culture",
+      useCase: "Editorial Storytelling · Urban Mobility · Cultural Biennials",
+      moodClass: "mood-risograph-cartography",
+      palette: ["#1D3557", "#E63946", "#F1FAEE", "#A8DADC", "#2B2D42"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Field Theory",
+      image: "/images/risograph_cartography.png",
+      gallery: [
+        "/images/risograph_cartography.png",
+        "/images/risograph_cartography.jpg"
+      ],
+      visualTraits: ["Topographic Contour Lines", "Misaligned Duotone Riso Inks", "Lat/Long Coordinate Crosshairs", "Unbleached Field Paper Tooth"],
+      typographyStyle: "Documentary Field-Note Serif paired with Monospace GPS Coordinates",
+      photographyStyle: "Overhead print specimen captures showing ink overprint and paper fibers",
+      uiStyle: "Map-Grid Containers, Coordinate Marginalia, Duotone Filter Overlays",
+      creativeInsights: {
+        distinctiveElements: "Turning geographic data into tactile print poetry through deliberate two-plate ink misregistration.",
+        reusableDecisions: ["Duotone navy + crimson overprint badges", "Topographic contour background hairlines", "Live coordinate stamps in card headers"],
+        navrineTakeaways: "Location storytelling becomes memorable when cold GPS maps are translated into warm physical print craft.",
+        recommendedClients: ["Outdoor & travel publications", "Urban mobility startups", "Architecture exhibitions"],
+        antiPatterns: ["Using unstyled default web map tiles without typographic or chromatic curation"]
+      }
+    },
+    {
+      id: "cyanotype-indigo-grain",
+      title: "Cyanotype & Indigo Grain: Prussian Blue Botanical Prints",
+      desc: "Handcrafted Prussian-blue iron-salt contact prints and deep monochrome indigo grain silhouettes creating quiet, constraint-driven photographic poetry.",
+      category: "Photography",
+      useCase: "Botanical Apothecary · Art Publishing · Luxury Fragrance",
+      moodClass: "mood-cyanotype-indigo-grain",
+      palette: ["#002B5B", "#1A5F7A", "#EBF4F6", "#05192D", "#57C5B6"],
+      strength: 3,
+      span: "span-2",
+      featured: true,
+      tag: "Constraint Print",
+      image: "/images/cyanotype_indigo_grain.png",
+      gallery: [
+        "/images/cyanotype_indigo_grain.png",
+        "/images/cyanotype_indigo_grain.jpg"
+      ],
+      visualTraits: ["Prussian Blue Iron-Salt Wash", "Botanical Contact Silhouettes", "Painterly Chemical Brush Edges", "Heavy Indigo Film Grain"],
+      typographyStyle: "Refined High-Contrast Book Serif with Generous Tracking",
+      photographyStyle: "UV sun-exposed cyanotype contact printing and pushed monochrome indigo film",
+      uiStyle: "Restrained Single-Hue Editorial, Watercolor Edge Masks, Calm Whitespace",
+      creativeInsights: {
+        distinctiveElements: "Radical single-color discipline: deep Prussian blue and paper white produce extraordinary luxury and depth.",
+        reusableDecisions: ["Strict single-hue indigo monochrome treatments", "Painterly brushed chemical frame borders", "Botanical double-exposure silhouettes"],
+        navrineTakeaways: "Limiting a brand to one historic pigment immediately creates cohesive editorial authority.",
+        recommendedClients: ["Botanical fragrance houses", "Literary magazines", "Artisanal hospitality brands"],
+        antiPatterns: ["Adding bright RGB accents that break the chemical cyanotype illusion"]
+      }
+    },
+    {
+      id: "liquid-glass-ui",
+      title: "Liquid Glass UI: Refractive Optical Surfaces & Voice Orbs",
+      desc: "WebKit-ready refractive beveled glass cards, prismatic edge caustics, and responsive floating voice orbs bringing tactile optical physics to modern spatial interfaces.",
+      category: "Product UI",
+      useCase: "AI Assistants · Spatial OS · Next-Gen Fintech Mobile Apps",
+      moodClass: "mood-liquid-glass-ui",
+      palette: ["#F5F7FA", "#6366F1", "#FF6B4A", "#1E293B", "#38BDF8"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Rising +265%",
+      image: "/images/liquid_glass_ui.png",
+      gallery: [
+        "/images/liquid_glass_ui.png",
+        "/images/liquid_glass_ui.jpg"
+      ],
+      visualTraits: ["Prismatic Edge Caustics", "Beveled Refractive Glass Cards", "Glowing Iridescent Voice Orbs", "Tactile Frosted Depth"],
+      typographyStyle: "Clean Variable UI Sans (SF Pro / Inter) with Dotted Numeric Readouts",
+      photographyStyle: "Studio Cinema 4D optical glass renders with soft alabaster bounce lighting",
+      uiStyle: "Refractive Pill Controls, Floating Voice Feedback, High-Clarity Frosted Cards",
+      creativeInsights: {
+        distinctiveElements: "Moving beyond flat backdrop-blur to true optical edge refraction, subtle specular bevels, and living voice orbs.",
+        reusableDecisions: ["Refractive specular top-edge borders on floating cards", "Animated voice-orb state indicators", "Dotted tabular numerals for live telemetry"],
+        navrineTakeaways: "Tactile optical glass turns passive dashboards into physical instruments users instinctively want to touch.",
+        recommendedClients: ["AI voice & mobile assistants", "Consumer fintech apps", "Health & biometric wearables"],
+        antiPatterns: ["Heavy illegible blur overlays without crisp foreground typographic contrast"]
+      }
+    },
+    {
+      id: "indonesian-vernacular",
+      title: "Indonesian Vernacular: Warung Lettering & Street Packaging",
+      desc: "Resourceful everyday Indonesian visual culture drawn from hand-painted warung signs, vintage tea-box seals, matchbox typography, and market banners.",
+      category: "Visual Culture",
+      useCase: "Local F&B Brands · Cultural Packaging · Streetwear Capsule Drops",
+      moodClass: "mood-indonesian-vernacular",
+      palette: ["#C83E2B", "#F2B705", "#1F4E3D", "#F4EAD5", "#1C1612"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "Local Archive",
+      image: "/images/indonesian_vernacular.png",
+      gallery: [
+        "/images/indonesian_vernacular.png",
+        "/images/indonesian_vernacular.jpg"
+      ],
+      visualTraits: ["Hand-Painted Warung Lettering", "Vintage Tea & Matchbox Borders", "Distressed Letterpress Grain", "Vermilion & Mustard Ochre Ink"],
+      typographyStyle: "Expressive Condensed Woodblock Sans paired with Ornate Folk Seals",
+      photographyStyle: "Street documentary close-ups of hand-painted market signage and aged paper tins",
+      uiStyle: "Framed Stamp Labels, High-Contrast Folk Borders, Tactile Cream Paper",
+      creativeInsights: {
+        distinctiveElements: "Celebrating functional street necessity—hand-brushed warung banners and heritage consumer tins—as high-craft visual heritage.",
+        reusableDecisions: ["Ornate corner packaging borders", "Vermilion red + emerald + ochre archival palettes", "Stamped seal metadata badges"],
+        navrineTakeaways: "Before importing global trends, the richest brand differentiation often sits right on the neighborhood street corner.",
+        recommendedClients: ["Contemporary Indonesian F&B", "Heritage coffee roasters", "Regional streetwear collectives"],
+        antiPatterns: ["Sterilizing organic hand-painted letterforms into stiff digital fonts"]
+      }
+    },
+    {
+      id: "indieweb-winamp-skins",
+      title: "IndieWeb & Winamp Skins: Expressive Personal Interfaces",
+      desc: "Rebellion against template uniformity: customizable metallic media-player skins, 88×31 web badges, draggable stickers, and poetic handmade personal web spaces.",
+      category: "Design Concept",
+      useCase: "Personal Portfolios · Music Players · Creative Community Tools",
+      moodClass: "mood-indieweb-winamp-skins",
+      palette: ["#3B82F6", "#10B981", "#A855F7", "#111827", "#FDE047"],
+      strength: 4,
+      span: "span-2",
+      featured: true,
+      tag: "2027 Web Shift",
+      image: "/images/indieweb_winamp_skins.png",
+      gallery: [
+        "/images/indieweb_winamp_skins.png",
+        "/images/indieweb_winamp_skins.jpg"
+      ],
+      visualTraits: ["Beveled Chrome Player Skins", "88×31 Pixel Web Badges", "Draggable Sticker Canvases", "Visible Expressive Software"],
+      typographyStyle: "Pixel System Bitmap mixed with Expressive Personal Display Type",
+      photographyStyle: "Decorated desktop collage captures and tactile hardware-inspired UI skins",
+      uiStyle: "Themeable Micro-Widgets, Freeform Canvas Layouts, Tactile LED Equalizers",
+      creativeInsights: {
+        distinctiveElements: "Rejecting 'invisible UI' dogma in favor of visible, joyful, hyper-personal software decoration and ownership.",
+        reusableDecisions: ["Themeable player widgets with tactile LED bars", "Collectible 88×31 status badges", "Freeform draggable canvas sections"],
+        navrineTakeaways: "Everyone will have an expressive personal site again when software invites play and identity instead of sterile uniformity.",
+        recommendedClients: ["Independent music platforms", "Creator sandbox tools", "Personal portfolio builders"],
+        antiPatterns: ["Breaking keyboard navigation or readability in pursuit of chaotic retro clutter"]
+      }
+    },
+    {
+      id: "alpine-utility",
+      title: "Alpine Utility: Sub-Zero Technical Equipment Modernism",
+      desc: "Cold high-altitude precision pairing matte obsidian shells, iridescent magenta ski-visor optics, and stark documentary outdoor portraiture with technical clarity.",
+      category: "Photography",
+      useCase: "Technical Outerwear · Performance Eyewear · Outdoor Hardware",
+      moodClass: "mood-alpine-utility",
+      palette: ["#0E1116", "#E2E8F0", "#FF2E7E", "#64748B", "#FFFFFF"],
+      strength: 3,
+      span: "span-2",
+      featured: true,
+      tag: "Performance Lab",
+      image: "/images/alpine_utility.png",
+      gallery: [
+        "/images/alpine_utility.png",
+        "/images/alpine_utility.jpg"
+      ],
+      visualTraits: ["Iridescent Visor Lens Reflection", "Sub-Zero Glacial Slate", "Matte Obsidian Technical Shell", "Crisp White Stencil Specs"],
+      typographyStyle: "Sharp Technical Stencil Sans paired with Ultralight Tabular Numerals",
+      photographyStyle: "High-altitude cold daylight macro lens studies and stark monochrome field shoots",
+      uiStyle: "Minimalist Spec Sheets, Ice-White Hairlines, High-Contrast Lens Badges",
+      creativeInsights: {
+        distinctiveElements: "Treating technical gear like precision optical instruments rather than lifestyle fashion accessories.",
+        reusableDecisions: ["Single iridescent lens accent against obsidian and ice white", "Technical spec stencil callouts", "Sub-zero glacial slate backgrounds"],
+        navrineTakeaways: "Restraint in extreme-environment branding creates instant technical credibility.",
+        recommendedClients: ["Technical ski & alpine brands", "Performance eyewear startups", "Endurance wearables"],
+        antiPatterns: ["Warm lifestyle filters that undermine crisp sub-zero optical clarity"]
+      }
     },
   ],
 
@@ -107,26 +1104,65 @@ export const ATLAS_DATA = {
     { id: "street-culture-grid", name: "Street Culture Grid", x: 85, y: 55, industries: "Streetwear, music, sports", palette: ["#050505","#B8FF4D","#FF4FD8","#F3EAD7"], type: "ABC Diatype · ABC Whyte", photo: "Mixed media collage, snapshot culture", ui: "Grid-heavy lookbook, sticker UI, label aesthetics", prompt: "Street culture grid lookbook, mixed flash photography, acid green accent, sticker tags", personality: "Tactile, social, encyclopedic" },
     { id: "retro-2000s-flash", name: "Retro 2000s Flash", x: 88, y: 40, industries: "Music, gaming, creator content", palette: ["#FF4FD8","#4D8DFF","#FFB84D","#050505"], type: "Helvetica Inserat · VHS Mono", photo: "Y2K compact-cam flash, pixel noise", ui: "Skeuomorph buttons, AIM bubbles, sticker chrome", prompt: "Y2K Flash interface, glossy bubble buttons, magenta and cyan, pixel noise overlay", personality: "Nostalgic, ironic, sensory" },
     { id: "indie-poster", name: "Indie Poster", x: 55, y: 22, industries: "Music venues, indie brands, zines", palette: ["#F3EAD7","#070707","#C97E4A","#FF4FD8"], type: "Times Now · Söhne Breit", photo: "Risograph print, off-register color", ui: "Risograph rough texture, two-color print logic", prompt: "Indie zine poster, riso two-color print, off-register, hand-set serif headline", personality: "Authentic, handmade, defiant" },
+    { id: "frutiger-eco", name: "Frutiger Eco", x: 64, y: 78, industries: "Clean tech, consumer OS, audio apps", palette: ["#00A8FF","#55E6C1","#7BED9F","#FFFFFF"], type: "Frutiger · Segoe UI", photo: "Sunlit grass horizons, macro water droplets", ui: "Translucent aqua glass, glossy pills, eco orbs", prompt: "Frutiger Aero glossy glass UI, cerulean sky, water droplets, emerald horizon", personality: "Hopeful, luminous, tactile" },
+    { id: "naive-sketch", name: "Naive Sketch", x: 80, y: 62, industries: "Indie F&B, snack CPG, specialty coffee", palette: ["#FF5E3A","#FFD60A","#2EC4B6","#FAF3E0"], type: "Hand-inked display · Irregular serif", photo: "Direct daylight tabletop with doodle overlays", ui: "Cut-paper stickers, wobbly ink dividers", prompt: "Naive hand-drawn packaging illustration, wobbly black ink outlines, coral and cream paper", personality: "Human, playful, unpolished" },
+    { id: "liquid-glass-os", name: "Liquid Glass OS", x: 30, y: 58, industries: "Spatial AI, mobile fintech, health wearables", palette: ["#F5F7FA","#6366F1","#FF6B4A","#1E293B"], type: "Inter Variable · Dotted Numerals", photo: "Optical glass 3D renders, soft bounce light", ui: "Refractive glass slabs, caustic edges, voice orbs", prompt: "Liquid glass spatial UI cards, prismatic beveled edges, glowing indigo voice orb", personality: "Fluid, refractive, alive" },
   ],
 
   aesthetics: [
-    { name: "Neo-Y2K", traits: "Translucent chrome, gradient orbs", palette: ["#4D8DFF","#FF4FD8","#E8E8FF","#1A0A2B"], mood: "mood-neoy2k" },
-    { name: "Retro 2000s", traits: "Pixel noise, skeuomorph chrome", palette: ["#FF4FD8","#4D8DFF","#FFB84D","#050505"], mood: "mood-cyber" },
-    { name: "Vintage Pop", traits: "Bleached film, halftone print", palette: ["#C97E4A","#F3EAD7","#8A4A2A"], mood: "mood-vintage" },
-    { name: "Cyber Street", traits: "Helvetica condensed, scanlines", palette: ["#4D8DFF","#B8FF4D","#050505"], mood: "mood-cyberstreet" },
-    { name: "Soft 3D", traits: "C4D pastels, soft shadow", palette: ["#F3EAD7","#FFD5E6","#E8D4F0"], mood: "mood-soft3d" },
-    { name: "Cool Blue Minimal", traits: "Off-white, cobalt accents", palette: ["#4D8DFF","#F3F5FA","#D8E4FF"], mood: "mood-blue-minimal" },
-    { name: "Chrome Future", traits: "Liquid metal, club-flyer rhythm", palette: ["#D8D8D8","#777777","#F0F0F0"], mood: "mood-chrome" },
-    { name: "Premium Dark", traits: "Hairline grid, mono labels", palette: ["#070707","#B8FF4D","#A8A8A0","#4D8DFF"], mood: "mood-dark-dashboard" },
-    { name: "Asian Pop", traits: "Saturated magenta, mixed script", palette: ["#FF4FD8","#FFB84D","#2B0A1F"], mood: "mood-asian-pop" },
-    { name: "Urban Editorial", traits: "Night sodium amber, motion blur", palette: ["#FFB84D","#FF4FD8","#050505"], mood: "mood-urban" },
-    { name: "Indie Sleaze", traits: "Direct flash, party blur", palette: ["#050505","#FF4FD8","#F3EAD7"], mood: "mood-street" },
-    { name: "Local Heritage Future", traits: "Batik motifs, future syntax", palette: ["#3A1F0A","#6B3A1A","#F3EAD7","#B8804A"], mood: "mood-local" },
-    { name: "Receipt Paper", traits: "Thermal print, monospaced typography, grainy monochrome", palette: ["#F0F0F0","#333333","#000000"], mood: "mood-receipt" },
-    { name: "Datamosh", traits: "Video compression artifacts, pixel smearing, broken keyframes", palette: ["#4D8DFF","#FF4FD8","#B8FF4D"], mood: "mood-datamosh" },
-    { name: "Blob Tracking", traits: "Liquid motion, abstract geometry, fluid simulation", palette: ["#FF4FD8","#FFB84D","#4D8DFF"], mood: "mood-blob" },
-    { name: "Night Vision", traits: "Green phosphor glow, grainy texture, low light infrared", palette: ["#B8FF4D","#0A2A0A","#000000"], mood: "mood-night-vision" },
-    { name: "CRT", traits: "Cathode ray tube, scanlines, RGB phosphor dots, chromatic aberration", palette: ["#4D8DFF","#FF4FD8","#B8FF4D"], mood: "mood-crt" },
+    { name: "Acidwave", traits: "Fluid neon chrome, melting liquid shapes, psychedelic gradients", palette: ["#39FF14", "#FF00FF", "#00FFFF", "#7928CA"], mood: "mood-acidwave", image: "/images/01_Acidwave.png" },
+    { name: "Y2K Futurism", traits: "Reflective bubble typography, cyber optimism, translucent tech", palette: ["#4D8DFF", "#FF4FD8", "#E8E8FF", "#00F0FF"], mood: "mood-neoy2k", image: "/images/02_Y2K_Futurism.png" },
+    { name: "K-Design", traits: "Seoul editorial typography, asymmetric hangul-latin grid", palette: ["#FF2A6D", "#05D9E8", "#F5F5F7", "#1E1E24"], mood: "mood-asian-pop", image: "/images/03_K-Design.png" },
+    { name: "Dreamscape", traits: "Ethereal floating terrain, metaphysical pastel depth", palette: ["#E2D4F0", "#FFD1DC", "#AEC6CF", "#3D2B56"], mood: "mood-3d-surrealism", image: "/images/04_Dreamscape.png" },
+    { name: "Halftone", traits: "Pop comic dots, mechanical CMYK misregistration, riso texture", palette: ["#FFE600", "#FF0055", "#00E5FF", "#111111"], mood: "mood-halftone", image: "/images/05_Halftone.png" },
+    { name: "Hyperbloom", traits: "Vibrant botanical macro, luminescent petals, dew optics", palette: ["#FF1361", "#FFF800", "#54E346", "#140152"], mood: "mood-hyperbloom", image: "/images/06_Hyperbloom.png" },
+    { name: "Neo-Brutalism", traits: "Monolithic raw concrete massing, stark geometric shadows", palette: ["#121212", "#D4D4D8", "#71717A", "#FF3B30"], mood: "mood-editorial-brutalism", image: "/images/07_Neo-Brutalism.png" },
+    { name: "Neo Swiss", traits: "Rationalist mathematical grid, precision typography, stark contrast", palette: ["#FF0000", "#111111", "#FFFFFF", "#2B2B2B"], mood: "mood-neo-swiss", image: "/images/08_Neo-Swiss.png" },
+    { name: "Synthwave", traits: "Phosphor neon sun, vanishing outrun cyber grids, magenta glow", palette: ["#FF007F", "#7928CA", "#00F5D4", "#FFE600"], mood: "mood-synthwave", image: "/images/09_Synthwave.png" },
+    { name: "Vector Surrealism", traits: "Impossible architectural geometry, clean flat vectors, optical depth", palette: ["#FF5964", "#35A7FF", "#FFE74C", "#386150"], mood: "mood-vector-surrealism", image: "/images/10_Vector-Surrealism.png" },
+    { name: "Receipt Paper", traits: "Thermal print, monospaced typography, grainy monochrome", palette: ["#F0F0F0","#333333","#000000"], mood: "mood-receipt", image: "/images/receipt_paper.png" },
+    { name: "Datamosh", traits: "Video compression artifacts, pixel smearing, broken keyframes", palette: ["#4D8DFF","#FF4FD8","#B8FF4D"], mood: "mood-datamosh", image: "/images/datamosh.png" },
+    { name: "Blob Tracking", traits: "Liquid motion, abstract geometry, fluid simulation", palette: ["#FF4FD8","#FFB84D","#4D8DFF"], mood: "mood-blob", image: "/images/blob_tracking.png" },
+    { name: "Night Vision", traits: "Green phosphor glow, grainy texture, low light infrared", palette: ["#B8FF4D","#0A2A0A","#000000"], mood: "mood-night-vision", image: "/images/night_vision.png" },
+    { name: "CRT", traits: "Cathode ray tube, scanlines, RGB phosphor dots, chromatic aberration", palette: ["#4D8DFF","#FF4FD8","#B8FF4D"], mood: "mood-crt", image: "/images/crt.png" },
+    { name: "Neo-Y2K", traits: "Translucent chrome, gradient orbs", palette: ["#4D8DFF","#FF4FD8","#E8E8FF","#1A0A2B"], mood: "mood-neoy2k", image: "/images/02_Y2K_Futurism.png" },
+    { name: "Retro 2000s", traits: "Pixel noise, skeuomorph chrome", palette: ["#FF4FD8","#4D8DFF","#FFB84D","#050505"], mood: "mood-cyber", image: "/images/Y2K_futurism_cyber_design_aesthetic_20261017192315_2.jpg" },
+    { name: "Vintage Pop", traits: "Bleached film, halftone print", palette: ["#C97E4A","#F3EAD7","#8A4A2A"], mood: "mood-vintage", image: "/images/05_Halftone.png" },
+    { name: "Cyber Street", traits: "Helvetica condensed, scanlines", palette: ["#4D8DFF","#B8FF4D","#050505"], mood: "mood-cyberstreet", image: "/images/09_Synthwave.png" },
+    { name: "Soft 3D", traits: "C4D pastels, soft shadow", palette: ["#F3EAD7","#FFD5E6","#E8D4F0"], mood: "mood-soft3d", image: "/images/04_Dreamscape.png" },
+    { name: "Cool Blue Minimal", traits: "Off-white, cobalt accents", palette: ["#4D8DFF","#F3F5FA","#D8E4FF"], mood: "mood-blue-minimal", image: "/images/08_Neo-Swiss.png" },
+    { name: "Chrome Future", traits: "Liquid metal, club-flyer rhythm", palette: ["#D8D8D8","#777777","#F0F0F0"], mood: "mood-chrome", image: "/images/01_Acidwave.png" },
+    { name: "Premium Dark", traits: "Hairline grid, mono labels", palette: ["#070707","#B8FF4D","#A8A8A0","#4D8DFF"], mood: "mood-dark-dashboard", image: "/images/07_Neo-Brutalism.png" },
+    { name: "Asian Pop", traits: "Saturated magenta, mixed script", palette: ["#FF4FD8","#FFB84D","#2B0A1F"], mood: "mood-asian-pop", image: "/images/03_K-Design.png" },
+    { name: "Urban Editorial", traits: "Night sodium amber, motion blur", palette: ["#FFB84D","#FF4FD8","#050505"], mood: "mood-urban", image: "/images/urban_night_photography.png" },
+    { name: "Indie Sleaze", traits: "Direct flash, party blur, raw 35mm grain, lo-fi hedonism", palette: ["#050505","#FF4FD8","#F3EAD7","#FFB84D"], mood: "mood-street", image: "/images/indie_sleaze.png" },
+    { name: "Local Heritage Future", traits: "Batik motifs, future syntax, Southeast Asian cultural modernism", palette: ["#3A1F0A","#6B3A1A","#B8804A","#F3EAD7"], mood: "mood-local", image: "/images/local_heritage_future.png" },
+    { name: "Acid Y2K", traits: "Saturated neon colors, liquid chrome", palette: ["#39FF14", "#FF00FF", "#00FFFF"], mood: "mood-acid-y2k", image: "/images/02_Y2K_Futurism.png" },
+    { name: "3D Surrealism", traits: "Dreamlike composition, soft pastel colors", palette: ["#FFD1DC", "#AEC6CF", "#CFCFC4"], mood: "mood-3d-surrealism", image: "/images/goated/3d_surrealism_1791024205143.jpg" },
+    { name: "Baugasm", traits: "Fluid vibrant gradients, abstract liquid shapes", palette: ["#8A2BE2", "#FF4500", "#00FFFF"], mood: "mood-baugasm", image: "/images/goated/baugasm_1791024256003.jpg" },
+    { name: "ASCII Art", traits: "Green monospace text, retro terminal", palette: ["#00FF00", "#000000", "#003300"], mood: "mood-ascii", image: "/images/goated/ascii_1791024292883.jpg" },
+    { name: "Pop Illustration", traits: "Vintage comic halftone, expressive linework", palette: ["#FFE600", "#FF0055", "#00E5FF"], mood: "mood-pop-illustration", image: "/images/Halftone_print_graphic_illustration_20261017192315.jpg" },
+    { name: "Thermal Heatmap", traits: "Infrared camera aesthetic, hot spots", palette: ["#0000FF", "#FF00FF", "#FFFF00"], mood: "mood-thermal", image: "/images/goated/thermal_heatmap_1791024341099.jpg" },
+    { name: "Vaporwave", traits: "1980s retro-futurism, grid floors, palm trees", palette: ["#FF66CC", "#00FFFF", "#9933CC"], mood: "mood-vaporwave", image: "/images/goated/vaporwave_1791024352511.jpg" },
+    { name: "ASCII Graphics", traits: "Monospace characters, retro terminal, green on black", palette: ["#00FF00", "#000000", "#003300"], mood: "mood-ascii-graphics", image: "/images/goated/ascii_1791024292883.jpg" },
+    { name: "Gen-X Soft Club", traits: "Ambient electronica, blurry 90s nostalgia, muted tones", palette: ["#A0A0A0", "#CFCFCF", "#E0E0E0"], mood: "mood-genx-soft-club", image: "/images/genx_soft_club_riso.png" },
+    { name: "Editorial Brutalism", traits: "Stark contrast, unstyled HTML feel, raw typography", palette: ["#000000", "#FFFFFF", "#FF0000"], mood: "mood-editorial-brutalism", image: "/images/goated/editorial_brutalism.jpg" },
+    { name: "Construction Grids", traits: "Blueprint lines, yellow accents, architectural geometry", palette: ["#FFFF00", "#000000", "#FFFFFF"], mood: "mood-construction-grids", image: "/images/navrine_construction_grids.png" },
+    { name: "Data Visuals", traits: "Wireframes, charts, infographics, futuristic UI", palette: ["#00FFFF", "#FF00FF", "#000000"], mood: "mood-data-visuals", image: "/images/navrine_kinetic_monospace.png" },
+    { name: "Frutiger Aero", traits: "Glossy aqua glass, cerulean sky, water droplets", palette: ["#00A8FF","#55E6C1","#7BED9F","#FFFFFF"], mood: "mood-frutiger-aero", image: "/images/frutiger_aero.png" },
+    { name: "Vectorheart", traits: "45-degree aerodynamic chevrons, late-90s racing HUD", palette: ["#00D2D3","#2E86DE","#FF9F43","#101820"], mood: "mood-vectorheart", image: "/images/vectorheart.png" },
+    { name: "Metalheart", traits: "Liquid chrome thorns, cobalt glow, CAD crosshairs", palette: ["#0047FF","#E6ECF5","#FF2E4C","#0B0E17"], mood: "mood-metalheart", image: "/images/metalheart.png" },
+    { name: "1-Bit Dither", traits: "Binary Bayer dot matrix, archival cream, zero greys", palette: ["#0A0A0A","#F4F3EE","#B5B4AE"], mood: "mood-1-bit-dither", image: "/images/one_bit_dither.png" },
+    { name: "Naive Design", traits: "Wobbly ink characters, cut-paper collage, folk warmth", palette: ["#FF5E3A","#FFD60A","#2EC4B6","#FAF3E0"], mood: "mood-naive-design", image: "/images/naive_design.png" },
+    { name: "Biopunk & Solarpunk", traits: "Translucent bio-glass, moss domes, cyan spores", palette: ["#0F3D2E","#2EF2AA","#E9FF70","#081C15"], mood: "mood-biopunk-solarpunk", image: "/images/biopunk_solarpunk.png" },
+    { name: "PSX Low-Poly", traits: "32-bit faceted 3D, crisp pixel textures, warm dusk", palette: ["#2B2D42","#F4A261","#E76F51","#8D99AE"], mood: "mood-psx-low-poly", image: "/images/psx_low_poly.png" },
+    { name: "Retrofuturism", traits: "Atomic orbital rings, chrome fins, 90s box-art optimism", palette: ["#FF6B35","#004E89","#F7C59F","#EFEFD0"], mood: "mood-retrofuturism", image: "/images/retrofuturism.png" },
+    { name: "Risograph Cartography", traits: "Topographic contours, duotone riso ink, lat/long grids", palette: ["#1D3557","#E63946","#F1FAEE","#A8DADC"], mood: "mood-risograph-cartography", image: "/images/risograph_cartography.png" },
+    { name: "Cyanotype & Indigo Grain", traits: "Prussian blue sun-prints, botanical contact silhouettes", palette: ["#002B5B","#1A5F7A","#EBF4F6","#05192D"], mood: "mood-cyanotype-indigo-grain", image: "/images/cyanotype_indigo_grain.png" },
+    { name: "Liquid Glass UI", traits: "Refractive beveled glass, prismatic caustics, voice orbs", palette: ["#F5F7FA","#6366F1","#FF6B4A","#1E293B"], mood: "mood-liquid-glass-ui", image: "/images/liquid_glass_ui.png" },
+    { name: "Indonesian Vernacular", traits: "Hand-painted warung lettering, vintage tin & matchbox art", palette: ["#C83E2B","#F2B705","#1F4E3D","#F4EAD5"], mood: "mood-indonesian-vernacular", image: "/images/indonesian_vernacular.png" },
+    { name: "IndieWeb & Winamp Skins", traits: "Custom chrome skins, 88x31 web badges, poetic canvas", palette: ["#3B82F6","#10B981","#A855F7","#111827"], mood: "mood-indieweb-winamp-skins", image: "/images/indieweb_winamp_skins.png" },
+    { name: "Alpine Utility", traits: "Sub-zero visor optics, obsidian matte shell, stencil specs", palette: ["#0E1116","#E2E8F0","#FF2E7E","#64748B"], mood: "mood-alpine-utility", image: "/images/alpine_utility.png" },
   ],
 
   photoStyles: [
@@ -147,6 +1183,12 @@ export const ATLAS_DATA = {
     { num: "04", title: "Notes App Manifesto", why: "Default iOS typography as a primary brand asset — radical legibility signals founder-mode authenticity.", platform: "X · LinkedIn", tags: ["Copy","Brand","Founder"], strength: 3 },
     { num: "05", title: "Process-As-Content", why: "Showing creative process (Figma, terminal, sketch) outperforms finished work for trust and recall.", platform: "X · YouTube", tags: ["BTS","Creator"], strength: 4 },
     { num: "06", title: "Sticker UI Carousel", why: "Hand-cut sticker overlays on photography read as ‘physical media’ — the cure to AI sameness.", platform: "IG · Pinterest", tags: ["Carousel","Brand"], strength: 3 },
+    { num: "07", title: "Anti-Slop Style Taxonomies", why: "Prompting AI with exact aesthetic names (Vectorheart, Frutiger Aero, 1-Bit Dither) outperforms vague 'clean/modern' cues by 4×.", platform: "IG · X", tags: ["AI","Prompting","Taste"], strength: 4 },
+    { num: "08", title: "Anti-Corporate Naive Marks", why: "Wobbly hand-inked mascots and imperfect snack labels beat sterile vector logos for Gen-Z emotional recall.", platform: "IG · Packaging", tags: ["Brand","Naive","DTC"], strength: 4 },
+    { num: "09", title: "Poetic Web & Personal Sandboxes", why: "Draggable sticker sites (mmm.page, neocities, omg.lol) and Winamp-inspired skins signal human curation over template feeds.", platform: "Web · IndieWeb", tags: ["Web","Culture","UI"], strength: 4 },
+    { num: "10", title: "Liquid Glass Microinteractions", why: "Refractive WebKit glass cards, glowing voice orbs, and receipt-printing UI moments turn flat screens tactile.", platform: "iOS · React", tags: ["Motion","UI","React"], strength: 4 },
+    { num: "11", title: "1-Bit Dither & Lost-Data 3D", why: "Downsampling Blender renders into pure binary Bayer dot matrices turns generic 3D into proprietary print craft.", platform: "Blender · Print", tags: ["3D","Dither","Poster"], strength: 3 },
+    { num: "12", title: "Agentic Design Skills (MCP)", why: "Open-source design rulesets and component MCPs wire senior typography and anti-slop gates directly into coding agents.", platform: "Claude · Cursor", tags: ["Dev","AI","Systems"], strength: 4 },
   ],
 
   prompts: [
@@ -191,6 +1233,69 @@ export const ATLAS_DATA = {
       category: "3D Product",
       tags: ["3D","Product","Brand"],
       body: 'Soft 3D product hero, <strong>pastel cream backdrop</strong> with translucent pink and lavender shapes, generous shadow, octane render, product floating in shaft of light, minimal, --ar 4:3 --s 250',
+    },
+    {
+      title: "Blob Tracking Fluid Dynamics",
+      tool: "Flux Pro 1.1",
+      category: "Generative UI",
+      tags: ["3D", "Fluid", "Vision"],
+      body: 'Generative interactive installation hero visual, <strong>viscous mercury chrome and neon magenta metaballs</strong> colliding across obsidian black floor, real-time computer vision bounding boxes, cyan coordinate telemetry overlays, volumetric refraction, octane render, 8k, --ar 16:9',
+    },
+    {
+      title: "Indie Sleaze After-Party Campaign",
+      tool: "Flux Pro 1.1",
+      category: "Photography",
+      tags: ["Photo", "Flash", "Night"],
+      body: 'Raw authentic <strong>2000s indie sleaze nightclub after-party</strong>, direct on-camera harsh xenon flash, blown-out specular highlights, motion shutter drag blur, heavy Kodak Portra 800 35mm analog grain, vintage Olympus compact point-and-shoot camera framing, smudged eyeliner, sweat and neon reflections, --ar 16:9',
+    },
+    {
+      title: "Local Heritage Future Identity",
+      tool: "Midjourney v7",
+      category: "Brand System",
+      tags: ["Batik", "Culture", "Identity"],
+      body: 'Hero cultural identity poster, <strong>contemporary procedural Batik Parang and Megamendung geometry</strong> rendered in warm copper foil and deep sienna on handmade unbleached cream cotton, futuristic Latin-Jawi typography lockups, architectural symmetry, directional studio lighting, --ar 16:9 --style raw',
+    },
+    {
+      title: "Frutiger Aero Eco-OS Hero",
+      tool: "Midjourney v7",
+      category: "Aesthetic",
+      tags: ["Aero", "Glass", "2000s"],
+      body: 'Luminous <strong>Frutiger Aero 2000s interface hero</strong>, rolling emerald grassy horizon beneath cerulean sky with cumulus clouds, suspended crystal water droplets, iridescent translucent glass orbs, bright morning sunlight flare, skeuomorphic specular highlights, --ar 16:9 --v 7',
+    },
+    {
+      title: "1-Bit Dither Lost Data Render",
+      tool: "Blender + Shader",
+      category: "Visual Culture",
+      tags: ["Dither", "3D", "Print"],
+      body: 'High-contrast <strong>pure 1-bit binary Floyd-Steinberg dither</strong> of a sculptural sports coupe and modernist concrete plaza, strictly black ink #0A0A0A on warm archival cream paper #F4F3EE, zero intermediate greys, crisp Macintosh bitmap border, --ar 16:9',
+    },
+    {
+      title: "Naive Sketch Packaging System",
+      tool: "Flux Pro 1.1",
+      category: "Brand System",
+      tags: ["Naive", "Packaging", "CPG"],
+      body: 'Flat-lay specialty snack & coffee packaging, <strong>naive hand-drawn tiger and citrus mascots</strong> with wobbly black ink outlines, cut-paper collage stickers in coral orange #FF5E3A and canary yellow #FFD60A on unbleached cream paper #FAF3E0, tactile riso tooth, --ar 16:9',
+    },
+    {
+      title: "Liquid Glass Spatial Voice Orb",
+      tool: "React / WebGL",
+      category: "Product UI",
+      tags: ["UI", "Glass", "Motion"],
+      body: 'Minimalist spatial UI showcase, <strong>beveled refractive liquid glass cards</strong> with prismatic edge caustics, glowing iridescent indigo #6366F1 and coral #FF6B4A voice feedback orb, dotted tabular numerals on alabaster #F5F7FA canvas, WebKit-compatible specular highlights, --ar 16:9',
+    },
+    {
+      title: "Risograph Cartography Field Poster",
+      tool: "Midjourney v7",
+      category: "Visual Culture",
+      tags: ["Riso", "Map", "Print"],
+      body: 'Editorial topographic map poster, <strong>duotone navy #1D3557 and fluorescent crimson #E63946 risograph ink</strong> slightly misregistered on textured cream paper #F1FAEE, coastal archipelago contour lines, monospace lat/long coordinate crosshairs, physical halftone dot grain, --ar 16:9',
+    },
+    {
+      title: "Indonesian Vernacular Heritage Print",
+      tool: "Flux Pro 1.1",
+      category: "Visual Culture",
+      tags: ["Vernacular", "Print", "Heritage"],
+      body: 'Vintage Indonesian street-craft typography collage, <strong>hand-painted warung sign lettering</strong> and classic tea-box ornate geometric borders in vermilion #C83E2B, mustard ochre #F2B705, forest emerald #1F4E3D on aged cream paper, distressed letterpress ink grain, --ar 16:9',
     },
   ],
 
@@ -245,6 +1350,16 @@ export const ATLAS_DATA = {
       meta: ["Founder","7 min","May 3"],
       visual: "jv-6",
     },
+  ],
+
+  tasteSkills: [
+    { title: "Stealing (Like an Artist)", desc: "Taking inspiration from multiple sources to create something new.", image: "/images/taste/taste_stealing_portra.jpg" },
+    { title: "Consuming Intentionally", desc: "Curating your inputs to ensure high-quality output.", image: "/images/taste/taste_consuming_portra.jpg" },
+    { title: "Knowledge of Artists", desc: "Building a deep visual archive of memory and art history.", image: "/images/taste/taste_knowledge_portra.jpg" },
+    { title: "Inferring Meaning", desc: "Reading between the lines to find the hidden structure.", image: "/images/taste/taste_inferring_portra.jpg" },
+    { title: "Extracting Ideas", desc: "Pulling the core essence out of complex designs or concepts.", image: "/images/taste/taste_extracting_portra.jpg" },
+    { title: "Recreating with your lens", desc: "Applying your unique perspective and style to an existing idea.", image: "/images/taste/taste_recreating_portra.jpg" },
+    { title: "Compounding it all", desc: "Letting these skills build on each other exponentially over time.", image: "/images/taste/taste_compounding_portra.jpg" },
   ],
 };
 

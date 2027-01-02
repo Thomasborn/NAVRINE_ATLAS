@@ -1,4 +1,6 @@
-'use client';
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { briefHref } from '@/lib/studio';
 import { ATLAS_DATA as D } from '@/data/data';
 
 function SignalStrength({ level }: { level: number }) {
@@ -12,6 +14,11 @@ function SignalStrength({ level }: { level: number }) {
   );
 }
 
+export const metadata: Metadata = {
+  title: 'Viral signals — Navrine Atlas',
+  description: 'Why content patterns are rising, where they live, and how to use them in product and campaign work.',
+};
+
 export default function ViralSignalsPage() {
   return (
     <section id="viral-signals">
@@ -19,7 +26,7 @@ export default function ViralSignalsPage() {
         <div className="section-head">
           <div className="head-meta">
             <span className="eyebrow">Viral Signals</span>
-            <h2 className="section-title">Read what's <em>rising</em>.</h2>
+            <h1 className="section-title">Read what&apos;s <em>rising</em>.</h1>
             <p className="lede">A content-intelligence layer over the atlas. Each signal tracks why a pattern is rising, where it lives, and how to translate it into product or campaign work.</p>
           </div>
           <div className="head-aside">
@@ -28,7 +35,7 @@ export default function ViralSignalsPage() {
         </div>
 
         <div className="viral-grid">
-          {D.viralSignals.map((v: any) => (
+          {D.viralSignals.map(v => (
             <article key={v.num} className="viral-card">
               <div className="viral-top">
                 <span className="viral-num">{v.num}</span>
@@ -41,7 +48,7 @@ export default function ViralSignalsPage() {
               </div>
               <div className="viral-foot">
                 <span>{v.platform}</span>
-                <a href="/studio" className="turn">Turn into campaign →</a>
+                <Link href={briefHref(v.title)} className="turn">Use in my campaign</Link>
               </div>
             </article>
           ))}

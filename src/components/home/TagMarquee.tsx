@@ -1,7 +1,8 @@
 const TAGS = [
-  'Neo-Y2K', 'Vintage Pop', 'Cyber Street', 'Urban Night', 'Chrome Future',
-  'Asian Pop', 'Indie Poster', 'Premium Dark', 'Street Flash', 'Viral Signal',
-  'AI Cover Art', 'Soft 3D', 'Quiet Luxury', 'Digital Brutalism',
+  'Frutiger Aero', 'Vectorheart', 'Metalheart', '1-Bit Dither', 'Naive Design',
+  'Biopunk', 'PSX Low-Poly', 'Risograph Cartography', 'Liquid Glass UI',
+  'Indonesian Vernacular', 'Blob Tracking', 'Indie Sleaze', 'Local Heritage Future',
+  'Neo-Y2K', 'Chrome Future', 'Gen-X Soft Club', 'Editorial Brutalism',
 ];
 
 export default function TagMarquee() {

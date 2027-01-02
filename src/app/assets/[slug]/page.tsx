@@ -1,41 +1,31 @@
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import Link from 'next/link';
 import { ATLAS_DATA as D } from '@/data/data';
+import AssetDetailView from '@/components/assets/AssetDetailView';
 
 type Props = {
   params: Promise<{ slug: string }>
 }
 
+const find = (slug: string) => D.assets.find(e => e.title.toLowerCase().replace(/ /g, '-') === slug);
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const entry = find((await params).slug);
+  return entry ? { title: `${entry.title} — Navrine Atlas`, description: `${entry.title}: ${entry.cat}, ${entry.format}. Request it from Navrine Studio.` } : {};
+}
+
 export default async function AssetDetail({ params }: Props) {
   const { slug } = await params;
-  const entry = D.assets.find((e: any) => e.title.toLowerCase().replace(/ /g, '-') === slug);
+  const entry = find(slug);
   
   if (!entry) {
     notFound();
   }
 
-  return (
-    <section id="detail">
-      <div className="shell" style={{ marginTop: '2rem' }}>
-        <div className="section-head" style={{ borderBottom: 'none', marginBottom: '1rem' }}>
-          <div className="head-meta">
-            <span className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              <Link href="/assets" style={{ textDecoration: 'none', color: 'inherit' }}>Assets</Link>
-              <span>/</span>
-              <span>{entry.cat}</span>
-            </span>
-            <h1 className="display" style={{ marginTop: '1rem' }}>{entry.title}</h1>
-            <p className="lede">Format: {entry.format} · Size: {entry.size}</p>
-          </div>
-          <div className="head-aside">
-            <a href={`mailto:hello@navrine.space?subject=${encodeURIComponent(`Asset request: ${entry.title}`)}`} className="btn btn-primary">Request Asset<span className="btn-icon"></span></a>
-          </div>
-        </div>
+  const related = D.assets
+    .filter(a => a.title !== entry.title)
+    .slice(0, 3);
 
-        <div style={{ marginTop: '2rem', width: '100%', height: '400px', borderRadius: '12px', overflow: 'hidden' }}>
-          <div className={`mood ${entry.visual}`} style={{ width: '100%', height: '100%' }}></div>
-        </div>
-      </div>
-    </section>
-  );
+  return <AssetDetailView entry={entry} related={related} />;
 }
+

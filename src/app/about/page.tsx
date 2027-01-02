@@ -1,3 +1,11 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+
+export const metadata: Metadata = {
+  title: 'About — Navrine Atlas',
+  description: 'Navrine Atlas is an editorial index of the visual signals shaping design, branding and creative direction, made by Navrine Studio.',
+};
+
 export default function AboutPage() {
   return (
     <section>
@@ -12,16 +20,16 @@ export default function AboutPage() {
         <div style={{ fontSize: '1.2rem', lineHeight: 1.8, color: 'var(--text-2)' }}>
           <p style={{ marginBottom: '2rem', color: 'var(--text-1)', fontSize: '1.5rem', lineHeight: 1.6 }}>Navrine Atlas is an editorial platform and visual culture index tracking the aesthetic signals that shape modern design, branding, and creative direction.</p>
           
-          <h3 style={{ color: 'var(--text-1)', marginTop: '3rem', marginBottom: '1rem' }}>The Mission</h3>
+          <h2 style={{ color: 'var(--text-1)', marginTop: '3rem', marginBottom: '1rem' }}>The Mission</h2>
           <p style={{ marginBottom: '1.5rem' }}>We believe that taste is not entirely subjective. Taste is the result of continuous exposure, curation, and the ability to spot patterns across different disciplines. The Atlas was built to make this process explicit rather than implicit.</p>
           
-          <h3 style={{ color: 'var(--text-1)', marginTop: '3rem', marginBottom: '1rem' }}>For Founders & Designers</h3>
+          <h2 style={{ color: 'var(--text-1)', marginTop: '3rem', marginBottom: '1rem' }}>For Founders & Designers</h2>
           <p style={{ marginBottom: '1.5rem' }}>Whether you are a founder trying to establish the visual positioning of a new SaaS product, or a creative director building a campaign system, the Atlas provides the reference material needed to make intentional choices.</p>
 
           <div style={{ marginTop: '4rem', padding: '3rem', background: 'var(--surface-1)', borderRadius: '12px', textAlign: 'center' }}>
-            <h3 style={{ color: 'var(--text-1)', marginBottom: '1rem' }}>Built by Navrine Studio</h3>
+            <h2 style={{ color: 'var(--text-1)', marginBottom: '1rem' }}>Built by Navrine Studio</h2>
             <p style={{ marginBottom: '2rem' }}>The Atlas is maintained by the design and cultural research team at Navrine Studio.</p>
-            <a href="/studio" className="btn btn-ghost">Visit Navrine Studio<span className="btn-icon"></span></a>
+            <Link href="/studio" className="btn btn-ghost">See what the studio does</Link>
           </div>
         </div>
       </div>

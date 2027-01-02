@@ -28,8 +28,8 @@ export default function PromptsPage() {
         <div className="section-head">
           <div className="head-meta">
             <span className="eyebrow">Prompt Library</span>
-            <h2 className="section-title">A <em>prompt</em> pack for every direction.</h2>
-            <p className="lede">920+ tuned prompts for image generation, UI, posters, album covers, campaigns, and brand systems. Tagged by tool, output, and atlas entry.</p>
+            <h1 className="section-title">A <em>prompt</em> pack for every direction.</h1>
+            <p className="lede">{D.prompts.length} curated prompts for image generation, UI, posters, album covers, campaigns, and brand systems. Tagged by tool, output, and atlas entry.</p>
           </div>
           <div className="head-aside">
             <button type="button" className="pill" onClick={copyAll}>{allCopied ? "Copied ✓" : "Copy all"}</button>

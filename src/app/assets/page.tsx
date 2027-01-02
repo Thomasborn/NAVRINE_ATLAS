@@ -14,8 +14,8 @@ export default function AssetsPage() {
         <div className="section-head">
           <div className="head-meta">
             <span className="eyebrow">Asset Library</span>
-            <h2 className="section-title">Download &amp; <em>deploy</em>.</h2>
-            <p className="lede">Editable templates, color packs, UI kits, shot lists, and concept boards — designed to drop into a project the same day you find them.</p>
+            <h1 className="section-title">Explore &amp; <em>request</em>.</h1>
+            <p className="lede">Explore templates, color packs, UI kits, shot lists, and concept boards. Open an asset to request access from the studio.</p>
           </div>
           <div className="head-aside">
             <button type="button" className={`pill ${format ? "active" : ""}`} onClick={nextFormat}>Format · {format ?? "All"}</button>
@@ -33,7 +33,7 @@ export default function AssetsPage() {
                 <div className="asset-title">{a.title}</div>
                 <div className="asset-cat">{a.cat}</div>
                 <div className="asset-foot">
-                  <a href={`/assets/${a.title.toLowerCase().replace(/ /g, '-')}`} className="dl">↓ Get asset</a>
+                  <a href={`/assets/${a.title.toLowerCase().replace(/ /g, '-')}`} className="dl">View asset →</a>
                   <span className="size">{a.size}</span>
                 </div>
               </div>

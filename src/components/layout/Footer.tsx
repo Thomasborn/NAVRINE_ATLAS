@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { briefHref, mailto } from '@/lib/studio';
 
 export default function Footer() {
   return (
@@ -11,7 +12,7 @@ export default function Footer() {
           <div className="footer-top">
             <div className="footer-brand">
               <p>The visual culture catalog for trends, aesthetics, design concepts, and creative direction. Built by Navrine Studio for designers, founders, and cultural builders.</p>
-              <Link href="/studio" className="btn btn-ghost">Build with Navrine Studio<span className="btn-icon"></span></Link>
+              <Link href={briefHref()} className="btn btn-ghost">Start a project<span className="btn-icon"></span></Link>
             </div>
 
             <div className="footer-col">
@@ -40,10 +41,9 @@ export default function Footer() {
               <h4>Editorial</h4>
               <ul>
                 <li><Link href="/journal">The Journal</Link></li>
-                <li><Link href="/journal">Field Notes</Link></li>
-                <li><Link href="/journal">Playbooks</Link></li>
+                <li><a href="/rss.xml">RSS feed</a></li>
                 <li><Link href="/submit">Submit Signal</Link></li>
-                <li><a href="mailto:hello@navrine.space?subject=Subscribe%20to%20the%20Navrine%20Atlas%20newsletter">Newsletter</a></li>
+                <li><a href={mailto('Subscribe to the Navrine Atlas newsletter')}>Request newsletter</a></li>
               </ul>
             </div>
 
@@ -51,19 +51,17 @@ export default function Footer() {
               <h4>Studio</h4>
               <ul>
                 <li><Link href="/studio">Navrine Studio</Link></li>
-                <li><Link href="/studio">Case Studies</Link></li>
-                <li><Link href="/studio">Hire Us</Link></li>
-                <li><a href="mailto:hello@navrine.space?subject=Press%20enquiry">Press</a></li>
-                <li><a href="mailto:hello@navrine.space">Contact</a></li>
+                <li><a href="https://navrine.com/work" target="_blank" rel="noopener">Case Studies</a></li>
+                <li><a href={mailto('Press enquiry')}>Press</a></li>
+                <li><a href={mailto('Hello Navrine')}>Contact</a></li>
               </ul>
             </div>
           </div>
 
           <div className="footer-bot">
-            <div>© {new Date().getFullYear()} Navrine Atlas · atlas.navrine.space</div>
+            <div>© {new Date().getFullYear()} Navrine Atlas · atlas.navrine.com</div>
             <div className="legal">
-              <Link href="/about">Terms</Link>
-              <Link href="/about">Privacy</Link>
+              <Link href="/about">About</Link>
               <a href="/rss.xml">RSS</a>
               <a href="/sitemap.xml">Sitemap</a>
             </div>

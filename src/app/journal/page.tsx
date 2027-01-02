@@ -1,5 +1,11 @@
+import type { Metadata } from 'next';
 import { ATLAS_DATA as D } from '@/data/data';
 import Link from 'next/link';
+
+export const metadata: Metadata = {
+  title: 'The Journal — Navrine Atlas',
+  description: 'Field notes on visual culture, taste and brand direction from the Navrine Atlas editors.',
+};
 
 export default function JournalPage() {
   const [feature, ...rest] = D.journal;
@@ -9,11 +15,10 @@ export default function JournalPage() {
         <div className="section-head">
           <div className="head-meta">
             <span className="eyebrow">The Journal</span>
-            <h2 className="section-title">Field notes on <em>visual culture</em>.</h2>
-            <p className="lede">Essays, playbooks, and field notes for designers, founders, and creative directors. SEO &amp; GEO-tuned for Google AI Overview, Perplexity, and Pinterest discovery.</p>
+            <h1 className="section-title">Field notes on <em>visual culture</em>.</h1>
+            <p className="lede">Essays, playbooks, and field notes for designers, founders, and creative directors.</p>
           </div>
           <div className="head-aside">
-            <Link href="/journal" className="pill">All essays</Link>
             <a href="/rss.xml" className="pill">RSS</a>
           </div>
         </div>
@@ -39,7 +44,7 @@ export default function JournalPage() {
             </div>
           </article>
 
-          {rest.map((j: any, idx: number) => {
+          {rest.map((j, idx: number) => {
             const isWide = idx === 4;
             return (
               <article key={j.title} className={`journal-card ${isWide ? "jr-wide" : "compact"}`}>

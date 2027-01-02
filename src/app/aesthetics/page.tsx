@@ -1,17 +1,18 @@
+import type { Metadata } from 'next';
 import CatalogLayout from '@/components/atlas/CatalogLayout';
-import { ATLAS_DATA as D } from '@/data/data';
-import { libraryAesthetics } from '@/data/aesthetics';
+import { allAesthetics } from '@/data/aesthetics';
+
+export const metadata: Metadata = {
+  title: 'Aesthetics — Navrine Atlas',
+  description: 'Curated design movements, technical concepts and visual cultures, with palettes, type and prompts for each.',
+};
 
 export default function AestheticsPage() {
-  const featured = D.featuredSignals.filter((entry: any) => entry.category === 'Aesthetic');
-  
-  const aesthetics = [...featured, ...libraryAesthetics];
-  
   return (
     <CatalogLayout 
-      title="Aesthetics Catalog" 
-      description="Explore specific aesthetic movements, tags, and subcultures mapped by Navrine Atlas." 
-      entries={aesthetics} 
+      title="Aesthetics and Design Signals" 
+      description="Explore curated design movements, technical concepts, visual cultures, and aesthetic specimens mapped by Navrine Atlas." 
+      entries={allAesthetics} 
     />
   );
 }

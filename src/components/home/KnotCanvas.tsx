@@ -22,7 +22,7 @@ export default function KnotCanvas() {
   return (
     <Canvas
       dpr={[1, 1.5]}
-      camera={{ position: [0, 0, 4], fov: 40 }}
+      camera={{ position: [0, 0, 5.4], fov: 40 }}
       gl={{ alpha: true, antialias: true }}
     >
       <Knot />

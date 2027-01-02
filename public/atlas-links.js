@@ -2,7 +2,7 @@
 // The export ships most "buttons" as plain divs and its nav anchors all point at index.html,
 // so clicks are resolved here by delegation — this survives Framer re-rendering the DOM on hydration.
 (() => {
-  const CONTACT = "mailto:hello@navrine.space";
+  const CONTACT = "mailto:hello@navrine.com";
   const key = (s) => (s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
   const text = (el) => (el.textContent || "").replace(/\s+/g, " ").trim();
 
@@ -21,6 +21,7 @@
   const FOOTER = {
     navrineatlas: "/",
     buildwithnavrinestudio: "/studio",
+    categories: "/categories",
     trends: "/trends",
     aesthetics: "/aesthetics",
     designconcepts: "/design-concepts",
@@ -61,7 +62,8 @@
     allessays: "/journal",
     rss: "/rss.xml",
     searchaestheticstrendspromptsphotographystylesorbrandconcepts: "/search",
-    category: "/search", region: "/search", industry: "/search", mood: "/search",
+    categories: "/categories",
+    category: "/categories", region: "/search", industry: "/search", mood: "/search",
     color: "/search", era: "/search", platform: "/search", usecase: "/search",
   };
 

@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { ATLAS_DATA as D } from '@/data/data';
@@ -6,9 +7,16 @@ type Props = {
   params: Promise<{ slug: string }>
 }
 
+const find = (slug: string) => D.journal.find(e => e.title.toLowerCase().replace(/[^a-z0-9]+/g, '-') === slug);
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const entry = find((await params).slug);
+  return entry ? { title: `${entry.title} — Navrine Atlas`, description: entry.excerpt } : {};
+}
+
 export default async function JournalDetail({ params }: Props) {
   const { slug } = await params;
-  const entry = D.journal.find((e: any) => e.title.toLowerCase().replace(/[^a-z0-9]+/g, '-') === slug);
+  const entry = find(slug);
   
   if (!entry) {
     notFound();
@@ -44,7 +52,7 @@ export default async function JournalDetail({ params }: Props) {
           <p style={{ marginBottom: '1.5rem' }}>This shift requires designers and founders to stop thinking about positioning solely as copy. Positioning is a sentence, but visual culture is the accent, posture, room, and weather of that sentence. It is the immediate, visceral read that someone gets before they have read a single word of your marketing site.</p>
           <div style={{ borderLeft: '2px solid var(--green)', paddingLeft: '1.5rem', margin: '3rem 0' }}>
             <h3 style={{ color: 'var(--text-1)', marginBottom: '0.5rem' }}>The Atlas Perspective</h3>
-            <p>To win in a saturated market, you don't just need a better product; you need a more fluent cultural read. You need to map the signals.</p>
+            <p>To win in a saturated market, you don&apos;t just need a better product; you need a more fluent cultural read. You need to map the signals.</p>
           </div>
         </div>
       </div>

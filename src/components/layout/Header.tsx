@@ -2,11 +2,14 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import AtlasMark from '@/components/brand/AtlasMark';
+import { briefHref } from '@/lib/studio';
 
 const groups = [
   {
     label: 'Atlas',
     items: [
+      { label: 'Categories', href: '/categories' },
       { label: 'Trends', href: '/trends' },
       { label: 'Aesthetics', href: '/aesthetics' },
       { label: 'Design Concepts', href: '/design-concepts' },
@@ -64,7 +67,7 @@ export default function Header() {
   return (
     <nav className="nav">
       <Link href="/" className="brand" aria-label="Navrine Atlas home" onClick={close}>
-        <span className="brand-mark"></span>
+        <AtlasMark className="brand-mark" />
         <span>
           <span className="brand-name">Navrine</span>
           <span className="brand-sub">/Atlas</span>
@@ -119,8 +122,8 @@ export default function Header() {
 
       <div className="nav-actions">
         <span className="nav-time">{time}</span>
-        <Link href="/submit" className="btn btn-ghost">
-          Submit<span className="btn-icon"></span>
+        <Link href={briefHref()} className="btn btn-primary" onClick={close}>
+          Start a project<span className="btn-icon"></span>
         </Link>
       </div>
 
