@@ -26,7 +26,7 @@ import {
   write,
   rows,
 } from './store';
-import { attempts, limit, numberEnv, provider, remote, threshold } from './providers';
+import { attempts, autoApprove, limit, numberEnv, provider, remote, threshold } from './providers';
 
 function queue(j: Job) {
   j.tries = 0;
@@ -41,6 +41,7 @@ function regenerate(j: Job, reason: string) {
   j.attempt++;
   j.frame = undefined;
   j.screen = undefined;
+  j.approval = undefined;
   j.reason = reason;
   j.stage = 'render';
   queue(j);
@@ -69,6 +70,27 @@ function distances(j: Job) {
     return { nearest: 1, distance: 0 };
   return result;
 }
+function approve(j: Job, by: 'automatic' | 'editor') {
+  j.state = 'approved';
+  j.approval = { by, at: Date.now(), threshold: threshold() };
+  j.provenance.push('approval · ' + by + ' · attempt ' + j.attempt);
+}
+
+// Explicitly recheck a selected earlier proof. Never sweep withdrawn or edited jobs on startup.
+export function recheckDraft(id: string, version: number) {
+  return atomic(() => {
+    const j = job(id);
+    if (!autoApprove() || j.updated !== version || j.state !== 'review' || !j.frame || !j.screen?.pass)
+      throw Error('Draft is not eligible for automatic approval');
+    const { nearest, distance } = distances(j);
+    const result = screen(evaluationSchema.parse(j.screen), nearest, distance, j.frame, threshold());
+    if (!result.pass) throw Error('Draft no longer passes screening');
+    j.screen = result;
+    approve(j, 'automatic');
+    save(j);
+  });
+}
+
 function advance(j: Job, result: unknown, media?: Media) {
   const r = reference(j.ref);
   j.lease = undefined;
@@ -100,7 +122,8 @@ function advance(j: Job, result: unknown, media?: Media) {
       const { nearest, distance } = distances(j);
       j.screen = screen(evaluationSchema.parse(result), nearest, distance, j.frame!, threshold());
       if (j.screen.pass) {
-        j.state = 'review';
+        if (autoApprove()) approve(j, 'automatic');
+        else j.state = 'review';
         j.reason = undefined;
       } else {
         j.state = 'rejected';
@@ -317,7 +340,7 @@ export function edit(id: string, action: string, note = '', content?: unknown, v
     } else if (action === 'regenerate' && ['review', 'rejected', 'approved'].includes(j.state))
       regenerate(j, note || j.reason || '');
     else if (action === 'approve' && j.state === 'review' && j.screen?.pass) {
-      j.state = 'approved';
+      approve(j, 'editor');
       j.reason = note;
     } else if (action === 'withdraw' && j.state === 'published') {
       write('DELETE FROM studies WHERE id=?', id);
@@ -334,6 +357,7 @@ export function edit(id: string, action: string, note = '', content?: unknown, v
       write('INSERT INTO studies VALUES(?,?,?,?)', j.id, JSON.stringify(entry), entry.created, j.frame!.id);
       j.state = 'published';
     } else throw Error('Invalid state or publishing disabled');
+    if (j.state !== 'approved' && j.state !== 'published') j.approval = undefined;
     save(j);
   });
 }

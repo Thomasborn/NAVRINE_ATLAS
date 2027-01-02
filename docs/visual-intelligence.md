@@ -50,6 +50,7 @@ The web process can process one eligible step at a time via **Process next step*
 | ATLAS_RPM | Shared rolling requests per minute, default 4 |
 | ATLAS_ATTEMPTS | Attempts per image and maximum tries per provider stage, default 2, range 1–8 |
 | ATLAS_THRESHOLD | Score needed to reach human review, default 90 |
+| ATLAS_AUTO_APPROVE | Set to `yes` on the server and worker to approve passing drafts automatically. Defaults to editor review. |
 | ATLAS_PUBLISH | Only `yes` permits the explicit publish action |
 
 Adapters live in one table in `src/intelligence/providers.ts`. To add a service, add its name to `engines` in `model.ts` and an entry with a `vision` or `image` function. The Anthropic adapter uses the Messages API with a JSON schema and discards any response that did not end normally. The OpenAI adapter expects Chat Completions vision with JSON object output and [image generations](https://developers.openai.com/api/docs/guides/image-generation) returning base64. Gemini uses [generateContent](https://ai.google.dev/gemini-api/docs/image-generation) with inline WebP, JSON text and inline image output. Select models that support these formats. Analyze and evaluate transmit normalized previews. The planning model sees DNA, creative direction and recent feedback including notes. The image provider receives a text prompt. Keep personal data out of captions and feedback, and review data processing terms before enabling any remote provider.
@@ -62,7 +63,7 @@ A reference must qualify before planning. Each candidate is compared with stored
 
 The seven scores have weights of 20% aesthetic quality, 15% realism, 20% originality, 15% alignment, 10% composition, 10% cultural accuracy and 10% editorial usefulness. Any critical defect or a total below the threshold (90 by default) causes regeneration within the attempt limit, then rejection. These numbers support editorial judgment. Inspect claims, attribution, cultural context, rights, typography, product geometry, visible text, and every public field including the prompt. A separate public credit is optional. Never put a private reference name or URL into public copy.
 
-Edits invalidate approval. Approve, then separately confirm Publish when server publication is enabled. Withdraw removes the public row, events, search entry, sitemap listing and image access. Previously cached public images may remain for five minutes. Private material remains for review. Platform-specific drafts are prepared for editors. Nothing sends social posts.
+Automatic approval applies at evaluation and still requires a passing score with no critical defects, duplicate or size failures. Open the private Approved tab to inspect results. Each decision is recorded in the private generation record. Edits and withdrawals return to review. With automatic approval disabled, approve each passing draft in the desk. Publication always requires a separate explicit action when server publication is enabled. Withdraw removes the public row, events, search entry, sitemap listing and image access. Previously cached public images may remain for five minutes. Private material remains for review. Platform-specific drafts are prepared for editors. Nothing sends social posts.
 
 ## Discovery and operation
 

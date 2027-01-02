@@ -200,3 +200,28 @@
     margin-bottom: 1rem;
   }
 }
+
+.proofs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 2rem;
+  align-items: start;
+}
+.desk .proofs button {
+  text-align: left;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  max-width: 46rem;
+}
+.proofs img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: contain;
+  background: var(--surface);
+  margin-bottom: 1rem;
+}
+.proofs h2 {
+  margin-top: 0.4rem;
+}

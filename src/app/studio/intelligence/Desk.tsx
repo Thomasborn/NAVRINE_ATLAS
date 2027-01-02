@@ -60,7 +60,7 @@ function Pairs({ values }: { values: object }) {
     </dl>
   );
 }
-const tabs = ['References', 'Import', 'Queue', 'Settings'] as const;
+const tabs = ['References', 'Import', 'Queue', 'Approved', 'Settings'] as const;
 const editable = [
   'title',
   'description',
@@ -147,7 +147,8 @@ export default function Desk() {
     choose('');
     setPrompt('');
     status('');
-    if (t === 'Queue') void run(() => load(token, '', 0, ''));
+    if (t === 'Approved' || t === 'Queue' || (tab === 'Approved' && t === 'References'))
+      void run(() => load(token, '', 0, '', t === 'Approved' ? 'approved' : ''));
   }
   function onForm(e: FormEvent<HTMLFormElement>, action: string, j?: Job) {
     e.preventDefault();
@@ -165,6 +166,10 @@ export default function Desk() {
               const key = String(new FormData(e.currentTarget).get('key'));
               void run(async () => {
                 await load(key);
+                if (window.location.hash === '#approved') {
+                  await load(key, '', 0, '', 'approved');
+                  setTab('Approved');
+                }
                 setToken(key);
               });
             }}
@@ -267,6 +272,10 @@ export default function Desk() {
         </div>
         <div>
           <small>
+            {data.autoApprove ? 'Auto-approval on' : 'Editor approval'} · {data.threshold}/100
+            {data.publishing ? '' : ' · Private only'}
+          </small>
+          <small>
             Reserved today · {data.costs} / {data.limit}¢
           </small>
           <button onClick={() => void run(() => load())}>Refresh</button>
@@ -299,6 +308,24 @@ export default function Desk() {
       </nav>
       <p role="status">{busy ? 'Working…' : message}</p>
       <fieldset disabled={busy}>
+        {tab === 'Approved' && (
+          <div className={css.proofs}>
+            {data.jobs
+              .filter((j) => j.state === 'approved' && j.frame)
+              .map((j) => (
+                <button key={j.id} onClick={() => open(j)}>
+                  <Frame token={token} id={j.frame!.id} alt={j.concept!.alt} />
+                  <small>
+                    {j.approval?.by === 'automatic' ? 'Auto-approved' : 'Editor approved'} · {j.screen?.total}
+                    /100
+                  </small>
+                  <h2>{j.concept?.title}</h2>
+                  <p>{j.concept?.description}</p>
+                </button>
+              ))}
+            {!busy && !data.jobs.some((j) => j.state === 'approved') && <p>No approved drafts yet.</p>}
+          </div>
+        )}
         {tab === 'Import' && (
           <div className={css.split}>
             <aside>
@@ -491,7 +518,10 @@ export default function Desk() {
               {job ? (
                 <div key={job.id + job.updated}>
                   <small>
-                    {job.stage} / {job.state}
+                    {job.stage} /{' '}
+                    {job.approval?.by === 'automatic' && job.state === 'approved'
+                      ? 'Auto-approved'
+                      : job.state}
                   </small>
                   <h2>{job.concept?.title || 'Reference analysis'}</h2>
                   <p>{job.error || (job.state !== 'review' && job.reason)}</p>
@@ -653,7 +683,7 @@ export default function Desk() {
                           Approve draft
                         </button>
                       )}
-                      {job.state === 'approved' && (
+                      {job.state === 'approved' && data.publishing && (
                         <>
                           <label>
                             Public image credit · optional

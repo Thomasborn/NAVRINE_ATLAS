@@ -26,7 +26,7 @@ import {
   spent,
   write,
 } from '../src/intelligence/store';
-import { assign, edit, manual, tick } from '../src/intelligence/engine';
+import { assign, edit, manual, recheckDraft, tick } from '../src/intelligence/engine';
 import { normalize, postURL, savedPosts, frames } from '../src/intelligence/media';
 import { discover, studyMap } from '../src/intelligence/search';
 import { portableSchema, remote } from '../src/intelligence/providers';
@@ -95,6 +95,8 @@ beforeEach(() => {
     ATLAS_PRIVATE_DIR: dir,
     ATLAS_EDITOR_TOKEN: 'x'.repeat(36),
     ATLAS_PUBLISH: '',
+    ATLAS_AUTO_APPROVE: '',
+    ATLAS_THRESHOLD: '90',
     ATLAS_ATTEMPTS: '2',
     ATLAS_OPENAI_VISION: 'mock',
     OPENAI_API_KEY: 'test-only',
@@ -443,4 +445,59 @@ test('A successful retry keeps previous proofs and prompt provenance private', a
   edit(j.id, 'approve', '', undefined, draft.updated);
   edit(j.id, 'publish', '', undefined, job(j.id).updated);
   assert.doesNotMatch(JSON.stringify(published(j.id)), /private attempt|renderPrompts|history/);
+});
+
+test('Automatic approval records the screening decision without publishing or retaining approval after edits', async () => {
+  process.env.ATLAS_AUTO_APPROVE = 'yes';
+  process.env.ATLAS_PUBLISH = 'yes';
+  const { j } = await setup();
+  await manual(j.id, 'render', await candidate(), 'artist');
+  await manual(j.id, 'evaluate', verdict, 'critic');
+  const proof = job(j.id);
+  assert.equal(proof.state, 'approved');
+  assert.equal(proof.approval?.by, 'automatic');
+  assert.equal(proof.approval?.threshold, 90);
+  assert.equal(published(j.id), undefined);
+  assert.equal(asset(j.id, false, true), undefined);
+  edit(j.id, 'edit', '', { ...proof.concept, title: 'New copy' }, proof.updated);
+  assert.equal(job(j.id).state, 'review');
+  assert.equal(job(j.id).approval, undefined);
+  assert.throws(() => edit(j.id, 'publish', '', undefined, job(j.id).updated));
+});
+test('Auto-approval still rejects defects, low scores and reused media', async () => {
+  process.env.ATLAS_AUTO_APPROVE = 'yes';
+  process.env.ATLAS_ATTEMPTS = '1';
+  await setup();
+  for (const [i, j] of jobs().slice(1).entries()) {
+    const file = i === 2 ? await image('orange') : await candidate();
+    await manual(j.id, 'render', file, 'artist');
+    await manual(
+      j.id,
+      'evaluate',
+      i === 0
+        ? { ...verdict, critical: ['impossible reflection'] }
+        : i === 1
+          ? { ...verdict, scores: { ...verdict.scores, originality: 20 } }
+          : verdict,
+      'critic',
+    );
+    assert.equal(job(j.id).state, 'rejected');
+    assert.equal(job(j.id).approval, undefined);
+  }
+  assert.equal(studyMap().length, 0);
+});
+test('Rechecking a selected draft respects the current threshold and version', async () => {
+  const { j } = await setup();
+  await manual(j.id, 'render', await candidate(), 'artist');
+  await manual(j.id, 'evaluate', verdict, 'critic');
+  const proof = job(j.id);
+  assert.throws(() => recheckDraft(j.id, proof.updated));
+  process.env.ATLAS_AUTO_APPROVE = 'yes';
+  process.env.ATLAS_THRESHOLD = '95';
+  assert.throws(() => recheckDraft(j.id, proof.updated));
+  process.env.ATLAS_THRESHOLD = '90';
+  assert.throws(() => recheckDraft(j.id, proof.updated - 1));
+  recheckDraft(j.id, proof.updated);
+  assert.equal(job(j.id).approval?.by, 'automatic');
+  assert.equal(studyMap().length, 0);
 });

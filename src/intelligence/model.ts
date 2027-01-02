@@ -153,6 +153,7 @@ export type Job = {
   concept?: Concept;
   frame?: Frame;
   screen?: Screen;
+  approval?: { by: 'automatic' | 'editor'; at: number; threshold: number };
   reason?: string;
   provenance: string[];
   renderPrompts?: { attempt: number; text: string }[];
@@ -199,6 +200,8 @@ export type Report = {
   collections: CollectionStatus[];
   spend: { stage: Stage; calls: number; cents: number }[];
   threshold: number;
+  autoApprove: boolean;
+  publishing: boolean;
   refs: Reference[];
   comparisons: Pick<Reference, 'id' | 'frames'>[];
   jobs: Job[];

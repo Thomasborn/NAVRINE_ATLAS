@@ -8,6 +8,7 @@ export const numberEnv = (key: string, def: number) => {
 };
 export const limit = () => numberEnv('ATLAS_DAILY_CENTS', 0);
 export const threshold = () => Math.min(100, numberEnv('ATLAS_THRESHOLD', 90));
+export const autoApprove = () => process.env.ATLAS_AUTO_APPROVE === 'yes';
 export const attempts = () => Math.min(8, Math.max(1, numberEnv('ATLAS_ATTEMPTS', 2)));
 export function provider(j: Job) {
   const image = j.stage === 'render';

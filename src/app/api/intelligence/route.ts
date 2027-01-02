@@ -4,7 +4,7 @@ import { assign, edit, manual, tick } from '@/intelligence/engine';
 import { maxFrames, settingsSchema, type Reference, type Report, type Job } from '@/intelligence/model';
 import { frames, postURL, savedPosts, type Media } from '@/intelligence/media';
 import { asset, atomic, docs, enqueue, ingest, job, reference, rows, spent } from '@/intelligence/store';
-import { attempts, availability, brief, limit, threshold } from '@/intelligence/providers';
+import { attempts, autoApprove, availability, brief, limit, threshold } from '@/intelligence/providers';
 
 export const runtime = 'nodejs';
 const headers = {
@@ -68,6 +68,8 @@ export function GET(req: Request) {
       providers: availability(),
       attempts: attempts(),
       threshold: threshold(),
+      autoApprove: autoApprove(),
+      publishing: process.env.ATLAS_PUBLISH === 'yes',
       states: rows('SELECT state,count(*) n FROM jobs GROUP BY state ORDER BY state'),
       collections: rows(
         `SELECT json_extract(doc,'$.collection') name,count(*) total,
