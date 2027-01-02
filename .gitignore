@@ -47,3 +47,6 @@ next-env.d.ts
 *.sqlite
 *.sqlite-shm
 *.sqlite-wal
+
+# Built on a third-party photo, replaced on the site
+/public/images/goated/editorial_brutalism.jpg

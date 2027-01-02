@@ -159,7 +159,7 @@ window.ATLAS_DATA = {
     { name: "Vaporwave", traits: "1980s retro-futurism, grid floors, palm trees", palette: ["#FF66CC", "#00FFFF", "#9933CC"], mood: "mood-vaporwave", image: "/images/goated/vaporwave_1791024352511.jpg" },
     { name: "ASCII Graphics", traits: "Monospace characters, retro terminal, green on black", palette: ["#00FF00", "#000000", "#003300"], mood: "mood-ascii-graphics", image: "/images/goated/ascii_1791024292883.jpg" },
     { name: "Gen-X Soft Club", traits: "Ambient electronica, blurry 90s nostalgia, muted tones", palette: ["#A0A0A0", "#CFCFCF", "#E0E0E0"], mood: "mood-genx-soft-club", image: "/images/genx_soft_club_riso.png" },
-    { name: "Editorial Brutalism", traits: "Stark contrast, unstyled HTML feel, raw typography", palette: ["#000000", "#FFFFFF", "#FF0000"], mood: "mood-editorial-brutalism", image: "/images/goated/editorial_brutalism.jpg" },
+    { name: "Editorial Brutalism", traits: "Stark contrast, unstyled HTML feel, raw typography", palette: ["#000000", "#FFFFFF", "#FF0000"], mood: "mood-editorial-brutalism", image: "/images/07_Neo-Brutalism.png" },
     { name: "Construction Grids", traits: "Blueprint lines, yellow accents, architectural geometry", palette: ["#FFFF00", "#000000", "#FFFFFF"], mood: "mood-construction-grids", image: "/images/navrine_construction_grids.png" },
     { name: "Data Visuals", traits: "Wireframes, charts, infographics, futuristic UI", palette: ["#00FFFF", "#FF00FF", "#000000"], mood: "mood-data-visuals", image: "/images/navrine_kinetic_monospace.png" },
     { name: "Frutiger Aero", traits: "Glossy aqua glass, cerulean sky, water droplets", palette: ["#00A8FF","#55E6C1","#7BED9F","#FFFFFF"], mood: "mood-frutiger-aero", image: "/images/frutiger_aero.png" },
